@@ -191,21 +191,146 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| REPO-01 to REPO-06 | Phase 1 | Pending |
-| BUILD-01 to BUILD-05 | Phase 2 | Pending |
-| GO-01 to GO-29 | Phases 3-5 | Pending |
-| CS-01 to CS-21 | Phases 6-7 | Pending |
-| FE-01 to FE-22 | Phases 8-9 | Pending |
-| MOB-01 to MOB-29 | Phases 10-11 | Pending |
-| CPP-01 to CPP-15 | Phase 12 | Pending |
-| CI-01 to CI-04 | Phase 13 | Pending |
-| BRANCH-01 to BRANCH-03 | Phase 14 | Pending |
+| REPO-01 | Phase 1 | Pending |
+| REPO-02 | Phase 1 | Pending |
+| REPO-03 | Phase 1 | Pending |
+| REPO-04 | Phase 1 | Pending |
+| REPO-05 | Phase 1 | Pending |
+| REPO-06 | Phase 1 | Pending |
+| BUILD-01 | Phase 2 | Pending |
+| BUILD-02 | Phase 2 | Pending |
+| BUILD-03 | Phase 2 | Pending |
+| BUILD-04 | Phase 2 | Pending |
+| BUILD-05 | Phase 2 | Pending |
+| GO-01 | Phase 3 | Pending |
+| GO-02 | Phase 3 | Pending |
+| GO-03 | Phase 3 | Pending |
+| GO-04 | Phase 4 | Pending |
+| GO-05 | Phase 4 | Pending |
+| GO-06 | Phase 4 | Pending |
+| GO-07 | Phase 4 | Pending |
+| GO-08 | Phase 4 | Pending |
+| GO-09 | Phase 4 | Pending |
+| GO-10 | Phase 4 | Pending |
+| GO-11 | Phase 4 | Pending |
+| GO-12 | Phase 4 | Pending |
+| GO-13 | Phase 5 | Pending |
+| GO-14 | Phase 5 | Pending |
+| GO-15 | Phase 5 | Pending |
+| GO-16 | Phase 5 | Pending |
+| GO-17 | Phase 5 | Pending |
+| GO-18 | Phase 5 | Pending |
+| GO-19 | Phase 5 | Pending |
+| GO-20 | Phase 5 | Pending |
+| GO-21 | Phase 5 | Pending |
+| GO-22 | Phase 5 | Pending |
+| GO-23 | Phase 3 | Pending |
+| GO-24 | Phase 3 | Pending |
+| GO-25 | Phase 3 | Pending |
+| GO-26 | Phase 3 | Pending |
+| GO-27 | Phase 3 | Pending |
+| GO-28 | Phase 3 | Pending |
+| GO-29 | Phase 3 | Pending |
+| CS-01 | Phase 6 | Pending |
+| CS-02 | Phase 6 | Pending |
+| CS-03 | Phase 6 | Pending |
+| CS-04 | Phase 6 | Pending |
+| CS-05 | Phase 6 | Pending |
+| CS-06 | Phase 6 | Pending |
+| CS-07 | Phase 6 | Pending |
+| CS-08 | Phase 6 | Pending |
+| CS-09 | Phase 6 | Pending |
+| CS-10 | Phase 7 | Pending |
+| CS-11 | Phase 7 | Pending |
+| CS-12 | Phase 7 | Pending |
+| CS-13 | Phase 7 | Pending |
+| CS-14 | Phase 7 | Pending |
+| CS-15 | Phase 7 | Pending |
+| CS-16 | Phase 7 | Pending |
+| CS-17 | Phase 7 | Pending |
+| CS-18 | Phase 7 | Pending |
+| CS-19 | Phase 7 | Pending |
+| CS-20 | Phase 7 | Pending |
+| CS-21 | Phase 7 | Pending |
+| FE-01 | Phase 8 | Pending |
+| FE-02 | Phase 8 | Pending |
+| FE-03 | Phase 8 | Pending |
+| FE-04 | Phase 8 | Pending |
+| FE-05 | Phase 8 | Pending |
+| FE-06 | Phase 8 | Pending |
+| FE-07 | Phase 8 | Pending |
+| FE-08 | Phase 8 | Pending |
+| FE-09 | Phase 9 | Pending |
+| FE-10 | Phase 9 | Pending |
+| FE-11 | Phase 9 | Pending |
+| FE-12 | Phase 9 | Pending |
+| FE-13 | Phase 9 | Pending |
+| FE-14 | Phase 9 | Pending |
+| FE-15 | Phase 9 | Pending |
+| FE-16 | Phase 9 | Pending |
+| FE-17 | Phase 9 | Pending |
+| FE-18 | Phase 9 | Pending |
+| FE-19 | Phase 9 | Pending |
+| FE-20 | Phase 9 | Pending |
+| FE-21 | Phase 9 | Pending |
+| FE-22 | Phase 9 | Pending |
+| MOB-01 | Phase 10 | Pending |
+| MOB-02 | Phase 10 | Pending |
+| MOB-03 | Phase 10 | Pending |
+| MOB-04 | Phase 10 | Pending |
+| MOB-05 | Phase 10 | Pending |
+| MOB-06 | Phase 10 | Pending |
+| MOB-07 | Phase 11 | Pending |
+| MOB-08 | Phase 11 | Pending |
+| MOB-09 | Phase 11 | Pending |
+| MOB-10 | Phase 11 | Pending |
+| MOB-11 | Phase 11 | Pending |
+| MOB-12 | Phase 11 | Pending |
+| MOB-13 | Phase 11 | Pending |
+| MOB-14 | Phase 11 | Pending |
+| MOB-15 | Phase 11 | Pending |
+| MOB-16 | Phase 11 | Pending |
+| MOB-17 | Phase 11 | Pending |
+| MOB-18 | Phase 11 | Pending |
+| MOB-19 | Phase 11 | Pending |
+| MOB-20 | Phase 11 | Pending |
+| MOB-21 | Phase 11 | Pending |
+| MOB-22 | Phase 11 | Pending |
+| MOB-23 | Phase 11 | Pending |
+| MOB-24 | Phase 11 | Pending |
+| MOB-25 | Phase 11 | Pending |
+| MOB-26 | Phase 11 | Pending |
+| MOB-27 | Phase 11 | Pending |
+| MOB-28 | Phase 11 | Pending |
+| MOB-29 | Phase 10 | Pending |
+| CPP-01 | Phase 12 | Pending |
+| CPP-02 | Phase 12 | Pending |
+| CPP-03 | Phase 12 | Pending |
+| CPP-04 | Phase 12 | Pending |
+| CPP-05 | Phase 12 | Pending |
+| CPP-06 | Phase 12 | Pending |
+| CPP-07 | Phase 12 | Pending |
+| CPP-08 | Phase 12 | Pending |
+| CPP-09 | Phase 12 | Pending |
+| CPP-10 | Phase 12 | Pending |
+| CPP-11 | Phase 12 | Pending |
+| CPP-12 | Phase 12 | Pending |
+| CPP-13 | Phase 12 | Pending |
+| CPP-14 | Phase 12 | Pending |
+| CPP-15 | Phase 12 | Pending |
+| CI-01 | Phase 13 | Pending |
+| CI-02 | Phase 13 | Pending |
+| CI-03 | Phase 13 | Pending |
+| CI-04 | Phase 13 | Pending |
+| BRANCH-01 | Phase 13 | Pending |
+| BRANCH-02 | Phase 13 | Pending |
+| BRANCH-03 | Phase 13 | Pending |
 
 **Coverage:**
-- v1 requirements: 119 total
-- Mapped to phases: 119
-- Unmapped: 0 ✓
+- v1 requirements: 134 total
+- Mapped to phases: 134
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-03-23*
-*Last updated: 2026-03-23 after initial definition*
+*Last updated: 2026-03-23 after roadmap creation*
