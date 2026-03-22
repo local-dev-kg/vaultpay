@@ -1,0 +1,30 @@
+boundaries:
+  - name: gateway
+    language: go
+    path: backends/gateway
+    description: API gateway and authentication service
+    port: 8080
+
+  - name: payments
+    language: csharp
+    path: backends/payments
+    description: Payment processing service
+    port: 5000
+
+  - name: frontend
+    language: typescript
+    path: frontend
+    description: Next.js web application
+    port: 3000
+
+  - name: mobile
+    language: kotlin
+    path: mobile
+    description: Android mobile application
+    port: null
+
+  - name: vaultcrypto
+    language: cpp
+    path: libs/vaultcrypto
+    description: Shared cryptography library
+    port: null

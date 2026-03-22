@@ -1,1 +1,58 @@
+# Project-specific
 VULNERABILITIES.md
+
+# Node / TypeScript
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+.env.local
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+vendor/
+
+# C# / .NET
+bin/
+obj/
+*.user
+*.suo
+*.nupkg
+packages/
+*.DotSettings.user
+
+# Kotlin / Android
+.gradle/
+build/
+*.apk
+*.aab
+*.dex
+*.class
+local.properties
+
+# C++
+*.o
+*.a
+*.lib
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
