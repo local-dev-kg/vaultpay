@@ -26,7 +26,7 @@
 
 ### Go Gateway Backend (`backends/gateway/`)
 
-- [ ] **GO-01**: Directory structure per spec — `cmd/`, `internal/handlers/`, `internal/middleware/`, `internal/services/`, `internal/db/`, `internal/shared/`, `config/`
+- [x] **GO-01**: Directory structure per spec — `cmd/`, `internal/handlers/`, `internal/middleware/`, `internal/services/`, `internal/db/`, `internal/shared/`, `config/`
 - [ ] **GO-02**: `go.mod` and `go.sum` lockfiles
 - [ ] **GO-03**: `cmd/server/main.go` — Gin server setup, `gin.SetMode(gin.DebugMode)`, `BuildChain(50)` middleware
 - [ ] **GO-04**: `internal/handlers/auth.go` — login, register, password reset, MFA (all authn vulns)
@@ -48,12 +48,12 @@
 - [ ] **GO-20**: `internal/services/email_service.go` — template injection via string concat
 - [ ] **GO-21**: `internal/services/ai_service.go` — prompt injection, `InsecureSkipVerify: true`
 - [ ] **GO-22**: `internal/services/file_service.go` — file handling helper
-- [ ] **GO-23**: `internal/db/postgres.go` — hardcoded connection string, no SSL
-- [ ] **GO-24**: `internal/db/mongo.go` — NoSQL injection via BSON from user JSON
-- [ ] **GO-25**: `internal/db/queries.go` — raw SQL query builder
-- [ ] **GO-26**: `internal/models/user.go`, `session.go`, `document.go`
-- [ ] **GO-27**: `config/config.go` — split AWS key (`"AKIA"` + `"IOSFODNN7EXAMPLE"`), `os.Getenv` references
-- [ ] **GO-28**: `config/config.sample.yaml` — placeholder secrets (false positive targets)
+- [x] **GO-23**: `internal/db/postgres.go` — hardcoded connection string, no SSL
+- [x] **GO-24**: `internal/db/mongo.go` — NoSQL injection via BSON from user JSON
+- [x] **GO-25**: `internal/db/queries.go` — raw SQL query builder
+- [x] **GO-26**: `internal/models/user.go`, `session.go`, `document.go`
+- [x] **GO-27**: `config/config.go` — split AWS key (`"AKIA"` + `"IOSFODNN7EXAMPLE"`), `os.Getenv` references
+- [x] **GO-28**: `config/config.sample.yaml` — placeholder secrets (false positive targets)
 - [ ] **GO-29**: `.env` committed to git before `.gitignore` (EC-43: AWS, OpenAI, Stripe, JWT, SendGrid keys)
 
 ### C# Payments Backend (`backends/payments/`)
@@ -202,7 +202,7 @@
 | BUILD-03 | Phase 2 | Complete |
 | BUILD-04 | Phase 2 | Complete |
 | BUILD-05 | Phase 2 | Complete |
-| GO-01 | Phase 3 | Pending |
+| GO-01 | Phase 3 | Complete |
 | GO-02 | Phase 3 | Pending |
 | GO-03 | Phase 3 | Pending |
 | GO-04 | Phase 4 | Pending |
@@ -224,12 +224,12 @@
 | GO-20 | Phase 5 | Pending |
 | GO-21 | Phase 5 | Pending |
 | GO-22 | Phase 5 | Pending |
-| GO-23 | Phase 3 | Pending |
-| GO-24 | Phase 3 | Pending |
-| GO-25 | Phase 3 | Pending |
-| GO-26 | Phase 3 | Pending |
-| GO-27 | Phase 3 | Pending |
-| GO-28 | Phase 3 | Pending |
+| GO-23 | Phase 3 | Complete |
+| GO-24 | Phase 3 | Complete |
+| GO-25 | Phase 3 | Complete |
+| GO-26 | Phase 3 | Complete |
+| GO-27 | Phase 3 | Complete |
+| GO-28 | Phase 3 | Complete |
 | GO-29 | Phase 3 | Pending |
 | CS-01 | Phase 6 | Pending |
 | CS-02 | Phase 6 | Pending |
