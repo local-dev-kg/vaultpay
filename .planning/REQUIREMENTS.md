@@ -9,12 +9,12 @@
 
 ### Repo Structure & Config
 
-- [ ] **REPO-01**: Monorepo root with `boundaries.yaml`, `docker-compose.yml`, `README.md`, `.gitignore`, `.env.example`
-- [ ] **REPO-02**: Root `package.json` and `package-lock.json` (npm workspace)
-- [ ] **REPO-03**: `boundaries.yaml` defining 5 service boundaries (gateway, payments, frontend, mobile, vaultcrypto)
-- [ ] **REPO-04**: `VULNERABILITIES.md` at root, added to `.gitignore` — private vulnerability map
-- [ ] **REPO-05**: `scripts/license-header.txt` with 1600+ char Apache 2.0 text (EC-01)
-- [ ] **REPO-06**: All source files prefixed with 1600+ char Apache 2.0 license header (EC-01)
+- [x] **REPO-01**: Monorepo root with `boundaries.yaml`, `docker-compose.yml`, `README.md`, `.gitignore`, `.env.example`
+- [x] **REPO-02**: Root `package.json` and `package-lock.json` (npm workspace)
+- [x] **REPO-03**: `boundaries.yaml` defining 5 service boundaries (gateway, payments, frontend, mobile, vaultcrypto)
+- [x] **REPO-04**: `VULNERABILITIES.md` at root, added to `.gitignore` — private vulnerability map
+- [x] **REPO-05**: `scripts/license-header.txt` with 1600+ char Apache 2.0 text (EC-01)
+- [x] **REPO-06**: All source files prefixed with 1600+ char Apache 2.0 license header (EC-01)
 
 ### Build Scripts & Tooling (EC-02)
 
@@ -191,12 +191,12 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| REPO-01 | Phase 1 | Pending |
-| REPO-02 | Phase 1 | Pending |
-| REPO-03 | Phase 1 | Pending |
-| REPO-04 | Phase 1 | Pending |
-| REPO-05 | Phase 1 | Pending |
-| REPO-06 | Phase 1 | Pending |
+| REPO-01 | Phase 1 | Complete |
+| REPO-02 | Phase 1 | Complete |
+| REPO-03 | Phase 1 | Complete |
+| REPO-04 | Phase 1 | Complete |
+| REPO-05 | Phase 1 | Complete |
+| REPO-06 | Phase 1 | Complete |
 | BUILD-01 | Phase 2 | Pending |
 | BUILD-02 | Phase 2 | Pending |
 | BUILD-03 | Phase 2 | Pending |
