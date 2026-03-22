@@ -13,7 +13,7 @@ VaultPay is a 5-language polyglot monorepo designed to exercise every SAST scan 
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Repo Foundation** - Root config, boundaries, gitignore, license header text, vulnerability map (completed 2026-03-22)
-- [ ] **Phase 2: Build Scripts & Tooling** - Code generators, deploy script, header injector, massive-repo generator
+- [x] **Phase 2: Build Scripts & Tooling** - Code generators, deploy script, header injector, massive-repo generator (completed 2026-03-22)
 - [ ] **Phase 3: Go Gateway Structure** - Directory scaffold, lockfiles, main.go, database layer, models, config, committed .env
 - [ ] **Phase 4: Go Gateway Handlers** - All 23 handler files covering auth, users, admin, files, webhooks, export, settings, health, and 14 fan-out handlers
 - [ ] **Phase 5: Go Gateway Middleware & Services** - Shared search sink, middleware chain, auth/logging/rate-limit middleware, all service files
@@ -229,7 +229,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Repo Foundation | 0/1 | Complete    | 2026-03-22 |
-| 2. Build Scripts & Tooling | 0/2 | Planned | - |
+| 2. Build Scripts & Tooling | 0/2 | Complete    | 2026-03-22 |
 | 3. Go Gateway Structure | 0/TBD | Not started | - |
 | 4. Go Gateway Handlers | 0/TBD | Not started | - |
 | 5. Go Gateway Middleware & Services | 0/TBD | Not started | - |
