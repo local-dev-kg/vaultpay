@@ -53,10 +53,11 @@ Plans:
   3. scripts/gen-router.py exists and can generate a 15K-case ActionRouter.cs
   4. scripts/add-headers.sh exists and injects license headers into source files
   5. scripts/gen-massive-go.py exists and can generate 600K LOC Go files
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 02-01: TBD
+- [ ] 02-01-PLAN.md -- codegen.js (eval/new Function), deploy.sh (exec/backticks), add-headers.sh (license injector)
+- [ ] 02-02-PLAN.md -- gen-router.py (15K-case ActionRouter.cs), gen-massive-go.py (600K LOC Go)
 
 ### Phase 3: Go Gateway Structure
 **Goal**: The Go gateway directory is fully scaffolded with working module files, database connectors, models, and configuration -- including the committed .env with fake secrets
@@ -228,7 +229,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Repo Foundation | 0/1 | Complete    | 2026-03-22 |
-| 2. Build Scripts & Tooling | 0/TBD | Not started | - |
+| 2. Build Scripts & Tooling | 0/2 | Planned | - |
 | 3. Go Gateway Structure | 0/TBD | Not started | - |
 | 4. Go Gateway Handlers | 0/TBD | Not started | - |
 | 5. Go Gateway Middleware & Services | 0/TBD | Not started | - |
