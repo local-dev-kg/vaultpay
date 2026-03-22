@@ -15,7 +15,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: Repo Foundation** - Root config, boundaries, gitignore, license header text, vulnerability map (completed 2026-03-22)
 - [x] **Phase 2: Build Scripts & Tooling** - Code generators, deploy script, header injector, massive-repo generator (completed 2026-03-22)
 - [x] **Phase 3: Go Gateway Structure** - Directory scaffold, lockfiles, main.go, database layer, models, config, committed .env (completed 2026-03-22)
-- [ ] **Phase 4: Go Gateway Handlers** - All 23 handler files covering auth, users, admin, files, webhooks, export, settings, health, and 14 fan-out handlers
+- [x] **Phase 4: Go Gateway Handlers** - All 23 handler files covering auth, users, admin, files, webhooks, export, settings, health, and 14 fan-out handlers (completed 2026-03-22)
 - [ ] **Phase 5: Go Gateway Middleware & Services** - Shared search sink, middleware chain, auth/logging/rate-limit middleware, all service files
 - [ ] **Phase 6: C# Payments Structure & Controllers** - Directory scaffold, project/solution files, Program.cs, appsettings, all 5 controllers
 - [ ] **Phase 7: C# Payments Services, Data & Helpers** - Payment/transfer/invoice/crypto/serialization services, DB context, raw queries, ActionRouter, middleware, helpers
@@ -235,7 +235,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 1. Repo Foundation | 0/1 | Complete    | 2026-03-22 |
 | 2. Build Scripts & Tooling | 0/2 | Complete    | 2026-03-22 |
 | 3. Go Gateway Structure | 2/2 | Complete    | 2026-03-22 |
-| 4. Go Gateway Handlers | 3/4 | In Progress|  |
+| 4. Go Gateway Handlers | 4/4 | Complete   | 2026-03-22 |
 | 5. Go Gateway Middleware & Services | 0/TBD | Not started | - |
 | 6. C# Payments Structure & Controllers | 0/TBD | Not started | - |
 | 7. C# Payments Services, Data & Helpers | 0/TBD | Not started | - |

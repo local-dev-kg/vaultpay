@@ -29,10 +29,10 @@
 - [x] **GO-01**: Directory structure per spec — `cmd/`, `internal/handlers/`, `internal/middleware/`, `internal/services/`, `internal/db/`, `internal/shared/`, `config/`
 - [x] **GO-02**: `go.mod` and `go.sum` lockfiles
 - [x] **GO-03**: `cmd/server/main.go` — Gin server setup, `gin.SetMode(gin.DebugMode)`, `BuildChain(50)` middleware
-- [ ] **GO-04**: `internal/handlers/auth.go` — login, register, password reset, MFA (all authn vulns)
-- [ ] **GO-05**: `internal/handlers/users.go` — CRUD, profile update (BOLA, privesc, mass-assignment)
-- [ ] **GO-06**: `internal/handlers/admin.go` — admin dashboard (BFLA, file-inclusion LFI)
-- [ ] **GO-07**: `internal/handlers/files.go` — KYC/avatar upload (command-injection, path-traversal, arbitrary-upload)
+- [x] **GO-04**: `internal/handlers/auth.go` — login, register, password reset, MFA (all authn vulns)
+- [x] **GO-05**: `internal/handlers/users.go` — CRUD, profile update (BOLA, privesc, mass-assignment)
+- [x] **GO-06**: `internal/handlers/admin.go` — admin dashboard (BFLA, file-inclusion LFI)
+- [x] **GO-07**: `internal/handlers/files.go` — KYC/avatar upload (command-injection, path-traversal, arbitrary-upload)
 - [x] **GO-08**: `internal/handlers/webhooks.go` — webhook management (xml-injection, SSRF)
 - [x] **GO-09**: `internal/handlers/export.go` — data export (unsafe-deserialization via gob)
 - [x] **GO-10**: `internal/handlers/settings.go` — app settings (object-injection via reflection)
@@ -205,10 +205,10 @@
 | GO-01 | Phase 3 | Complete |
 | GO-02 | Phase 3 | Complete |
 | GO-03 | Phase 3 | Complete |
-| GO-04 | Phase 4 | Pending |
-| GO-05 | Phase 4 | Pending |
-| GO-06 | Phase 4 | Pending |
-| GO-07 | Phase 4 | Pending |
+| GO-04 | Phase 4 | Complete |
+| GO-05 | Phase 4 | Complete |
+| GO-06 | Phase 4 | Complete |
+| GO-07 | Phase 4 | Complete |
 | GO-08 | Phase 4 | Complete |
 | GO-09 | Phase 4 | Complete |
 | GO-10 | Phase 4 | Complete |
