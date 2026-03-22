@@ -38,10 +38,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. boundaries.yaml defines exactly 5 service boundaries (gateway, payments, frontend, mobile, vaultcrypto)
   4. VULNERABILITIES.md exists at root and is listed in .gitignore
   5. scripts/license-header.txt exists and contains 1600+ characters of Apache 2.0 text
-**Plans**: TBD
+**Plans**: 1 plan
 
 Plans:
-- [ ] 01-01: TBD
+- [ ] 01-01-PLAN.md -- Root config files, npm workspace, boundaries, license header, vulnerability map
 
 ### Phase 2: Build Scripts & Tooling
 **Goal**: All build-time scripts exist and implement their specified behaviors (eval-based codegen, exec-based deploy, router generator, header injector, massive file generator)
@@ -227,7 +227,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Repo Foundation | 0/TBD | Not started | - |
+| 1. Repo Foundation | 0/1 | Not started | - |
 | 2. Build Scripts & Tooling | 0/TBD | Not started | - |
 | 3. Go Gateway Structure | 0/TBD | Not started | - |
 | 4. Go Gateway Handlers | 0/TBD | Not started | - |
