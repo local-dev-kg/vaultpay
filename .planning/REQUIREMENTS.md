@@ -18,10 +18,10 @@
 
 ### Build Scripts & Tooling (EC-02)
 
-- [ ] **BUILD-01**: `scripts/codegen.js` — uses `eval()` and `new Function()` for dynamic route generation
-- [ ] **BUILD-02**: `scripts/deploy.sh` — uses `exec` and backtick command substitution
+- [x] **BUILD-01**: `scripts/codegen.js` — uses `eval()` and `new Function()` for dynamic route generation
+- [x] **BUILD-02**: `scripts/deploy.sh` — uses `exec` and backtick command substitution
 - [ ] **BUILD-03**: `scripts/gen-router.py` — generates 15K-case `ActionRouter.cs`
-- [ ] **BUILD-04**: `scripts/add-headers.sh` — injects license headers into all source files
+- [x] **BUILD-04**: `scripts/add-headers.sh` — injects license headers into all source files
 - [ ] **BUILD-05**: `scripts/gen-massive-go.py` — generates 600K LOC Go files (for edge/massive-repo branch)
 
 ### Go Gateway Backend (`backends/gateway/`)
@@ -197,10 +197,10 @@
 | REPO-04 | Phase 1 | Complete |
 | REPO-05 | Phase 1 | Complete |
 | REPO-06 | Phase 1 | Complete |
-| BUILD-01 | Phase 2 | Pending |
-| BUILD-02 | Phase 2 | Pending |
+| BUILD-01 | Phase 2 | Complete |
+| BUILD-02 | Phase 2 | Complete |
 | BUILD-03 | Phase 2 | Pending |
-| BUILD-04 | Phase 2 | Pending |
+| BUILD-04 | Phase 2 | Complete |
 | BUILD-05 | Phase 2 | Pending |
 | GO-01 | Phase 3 | Pending |
 | GO-02 | Phase 3 | Pending |

@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: completed
-stopped_at: Completed 01-01-PLAN.md
-last_updated: "2026-03-22T22:45:54.633Z"
-last_activity: 2026-03-23 -- Completed 01-01-PLAN.md (repo foundation)
+status: in-progress
+stopped_at: Completed 02-01-PLAN.md
+last_updated: "2026-03-22T22:57:34Z"
+last_activity: 2026-03-23 -- Completed 02-01-PLAN.md (build scripts)
 progress:
   total_phases: 13
   completed_phases: 1
-  total_plans: 1
-  completed_plans: 1
-  percent: 100
+  total_plans: 3
+  completed_plans: 2
+  percent: 67
 ---
 
 # Project State
@@ -21,33 +21,34 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-23)
 
 **Core value:** A realistic-looking fintech monorepo that exercises every SAST vulnerability category across 5 languages with zero in-code indication of intentional weakness.
-**Current focus:** Phase 1: Repo Foundation
+**Current focus:** Phase 2: Build Scripts & Tooling
 
 ## Current Position
 
-Phase: 1 of 13 (Repo Foundation)
-Plan: 1 of 1 in current phase (COMPLETE)
-Status: Phase 1 complete
-Last activity: 2026-03-23 -- Completed 01-01-PLAN.md (repo foundation)
+Phase: 2 of 13 (Build Scripts & Tooling)
+Plan: 1 of 2 in current phase (COMPLETE)
+Status: Phase 2 in progress
+Last activity: 2026-03-23 -- Completed 02-01-PLAN.md (build scripts)
 
-Progress: [██████████] 100%
+Progress: [███████░░░] 67%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
-- Average duration: 3 min
-- Total execution time: 0.05 hours
+- Total plans completed: 2
+- Average duration: 2.5 min
+- Total execution time: 0.08 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 01-repo-foundation | 1 | 3 min | 3 min |
+| 02-build-scripts | 1 | 2 min | 2 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (3 min)
-- Trend: baseline
+- Last 5 plans: 01-01 (3 min), 02-01 (2 min)
+- Trend: stable
 
 *Updated after each plan completion*
 
@@ -64,6 +65,8 @@ Recent decisions affecting current work:
 - Roadmap: CI/CD and branch strategy merged into single final phase (depends on all prior phases)
 - [Phase 01-01]: Preserved existing detailed VULNERABILITIES.md rather than overwriting with template
 - [Phase 01-01]: Used full Apache 2.0 license text (11,842 chars) for EC-01 edge case
+- [Phase 02-01]: All six target extensions use /* */ block comment style for license headers
+- [Phase 02-01]: add-headers.sh checks first 5 lines for Copyright marker for idempotency
 
 ### Pending Todos
 
@@ -75,6 +78,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-22T22:44:55.943Z
-Stopped at: Completed 01-01-PLAN.md
+Last session: 2026-03-22T22:57:34Z
+Stopped at: Completed 02-01-PLAN.md
 Resume file: None
