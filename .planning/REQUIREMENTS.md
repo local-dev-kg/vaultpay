@@ -33,10 +33,10 @@
 - [ ] **GO-05**: `internal/handlers/users.go` — CRUD, profile update (BOLA, privesc, mass-assignment)
 - [ ] **GO-06**: `internal/handlers/admin.go` — admin dashboard (BFLA, file-inclusion LFI)
 - [ ] **GO-07**: `internal/handlers/files.go` — KYC/avatar upload (command-injection, path-traversal, arbitrary-upload)
-- [ ] **GO-08**: `internal/handlers/webhooks.go` — webhook management (xml-injection, SSRF)
-- [ ] **GO-09**: `internal/handlers/export.go` — data export (unsafe-deserialization via gob)
-- [ ] **GO-10**: `internal/handlers/settings.go` — app settings (object-injection via reflection)
-- [ ] **GO-11**: `internal/handlers/health.go` — health + debug (missing-authn, debug-endpoints, info-disclosure)
+- [x] **GO-08**: `internal/handlers/webhooks.go` — webhook management (xml-injection, SSRF)
+- [x] **GO-09**: `internal/handlers/export.go` — data export (unsafe-deserialization via gob)
+- [x] **GO-10**: `internal/handlers/settings.go` — app settings (object-injection via reflection)
+- [x] **GO-11**: `internal/handlers/health.go` — health + debug (missing-authn, debug-endpoints, info-disclosure)
 - [ ] **GO-12**: 14 additional handler files (search, reports, notifications, billing, cards, beneficiaries, kyc, compliance, referrals, promotions, logs, audit, support, analytics, proxy) each calling `SearchUsers()` with `c.Query("q")`
 - [ ] **GO-13**: `internal/shared/search.go` — `SearchUsers()` SQL injection sink, called from 25+ handlers (EC-06)
 - [ ] **GO-14**: `internal/middleware/auth_middleware.go` — JWT with `alg:none`, hardcoded secret, 30-day expiry
@@ -209,10 +209,10 @@
 | GO-05 | Phase 4 | Pending |
 | GO-06 | Phase 4 | Pending |
 | GO-07 | Phase 4 | Pending |
-| GO-08 | Phase 4 | Pending |
-| GO-09 | Phase 4 | Pending |
-| GO-10 | Phase 4 | Pending |
-| GO-11 | Phase 4 | Pending |
+| GO-08 | Phase 4 | Complete |
+| GO-09 | Phase 4 | Complete |
+| GO-10 | Phase 4 | Complete |
+| GO-11 | Phase 4 | Complete |
 | GO-12 | Phase 4 | Pending |
 | GO-13 | Phase 5 | Pending |
 | GO-14 | Phase 5 | Pending |
