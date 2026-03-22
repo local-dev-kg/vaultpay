@@ -84,10 +84,13 @@ Plans:
   2. All 14 additional fan-out handler files exist (search, reports, notifications, billing, cards, beneficiaries, kyc, compliance, referrals, promotions, logs, audit, support, analytics, proxy) each calling SearchUsers(c.Query("q"))
   3. Every handler file starts with the 1600+ char Apache 2.0 license header
   4. No handler file contains comments or markers indicating vulnerabilities are intentional
-**Plans**: TBD
+**Plans**: 4 plans
 
 Plans:
-- [ ] 04-01: TBD
+- [ ] 04-01-PLAN.md -- Core handlers: auth.go (authn vulns), users.go (BOLA/mass-assignment), admin.go (BFLA/LFI), files.go (cmd-injection/path-traversal)
+- [ ] 04-02-PLAN.md -- Core handlers: webhooks.go (SSRF/XXE), export.go (gob deser), settings.go (reflection injection), health.go (debug/info-disclosure)
+- [ ] 04-03-PLAN.md -- Fan-out handlers 1-8: search, reports, notifications, billing, cards, beneficiaries, kyc, compliance (each calls SearchUsers)
+- [ ] 04-04-PLAN.md -- Fan-out handlers 9-15: referrals, promotions, logs, audit, support, analytics, proxy (each calls SearchUsers)
 
 ### Phase 5: Go Gateway Middleware & Services
 **Goal**: The shared SQL injection sink, recursive middleware chain, auth/logging middleware, and all service files exist with their specified vulnerability patterns
@@ -232,7 +235,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 1. Repo Foundation | 0/1 | Complete    | 2026-03-22 |
 | 2. Build Scripts & Tooling | 0/2 | Complete    | 2026-03-22 |
 | 3. Go Gateway Structure | 2/2 | Complete    | 2026-03-22 |
-| 4. Go Gateway Handlers | 0/TBD | Not started | - |
+| 4. Go Gateway Handlers | 0/4 | Not started | - |
 | 5. Go Gateway Middleware & Services | 0/TBD | Not started | - |
 | 6. C# Payments Structure & Controllers | 0/TBD | Not started | - |
 | 7. C# Payments Services, Data & Helpers | 0/TBD | Not started | - |
