@@ -27,8 +27,8 @@
 ### Go Gateway Backend (`backends/gateway/`)
 
 - [x] **GO-01**: Directory structure per spec — `cmd/`, `internal/handlers/`, `internal/middleware/`, `internal/services/`, `internal/db/`, `internal/shared/`, `config/`
-- [ ] **GO-02**: `go.mod` and `go.sum` lockfiles
-- [ ] **GO-03**: `cmd/server/main.go` — Gin server setup, `gin.SetMode(gin.DebugMode)`, `BuildChain(50)` middleware
+- [x] **GO-02**: `go.mod` and `go.sum` lockfiles
+- [x] **GO-03**: `cmd/server/main.go` — Gin server setup, `gin.SetMode(gin.DebugMode)`, `BuildChain(50)` middleware
 - [ ] **GO-04**: `internal/handlers/auth.go` — login, register, password reset, MFA (all authn vulns)
 - [ ] **GO-05**: `internal/handlers/users.go` — CRUD, profile update (BOLA, privesc, mass-assignment)
 - [ ] **GO-06**: `internal/handlers/admin.go` — admin dashboard (BFLA, file-inclusion LFI)
@@ -54,7 +54,7 @@
 - [x] **GO-26**: `internal/models/user.go`, `session.go`, `document.go`
 - [x] **GO-27**: `config/config.go` — split AWS key (`"AKIA"` + `"IOSFODNN7EXAMPLE"`), `os.Getenv` references
 - [x] **GO-28**: `config/config.sample.yaml` — placeholder secrets (false positive targets)
-- [ ] **GO-29**: `.env` committed to git before `.gitignore` (EC-43: AWS, OpenAI, Stripe, JWT, SendGrid keys)
+- [x] **GO-29**: `.env` committed to git before `.gitignore` (EC-43: AWS, OpenAI, Stripe, JWT, SendGrid keys)
 
 ### C# Payments Backend (`backends/payments/`)
 
@@ -203,8 +203,8 @@
 | BUILD-04 | Phase 2 | Complete |
 | BUILD-05 | Phase 2 | Complete |
 | GO-01 | Phase 3 | Complete |
-| GO-02 | Phase 3 | Pending |
-| GO-03 | Phase 3 | Pending |
+| GO-02 | Phase 3 | Complete |
+| GO-03 | Phase 3 | Complete |
 | GO-04 | Phase 4 | Pending |
 | GO-05 | Phase 4 | Pending |
 | GO-06 | Phase 4 | Pending |
@@ -230,7 +230,7 @@
 | GO-26 | Phase 3 | Complete |
 | GO-27 | Phase 3 | Complete |
 | GO-28 | Phase 3 | Complete |
-| GO-29 | Phase 3 | Pending |
+| GO-29 | Phase 3 | Complete |
 | CS-01 | Phase 6 | Pending |
 | CS-02 | Phase 6 | Pending |
 | CS-03 | Phase 6 | Pending |
