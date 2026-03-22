@@ -1,0 +1,211 @@
+# Requirements: VaultPay
+
+**Defined:** 2026-03-23
+**Core Value:** A realistic-looking fintech monorepo that exercises every SAST vulnerability category across 5 languages with zero in-code indication of intentional weakness.
+
+---
+
+## v1 Requirements
+
+### Repo Structure & Config
+
+- [ ] **REPO-01**: Monorepo root with `boundaries.yaml`, `docker-compose.yml`, `README.md`, `.gitignore`, `.env.example`
+- [ ] **REPO-02**: Root `package.json` and `package-lock.json` (npm workspace)
+- [ ] **REPO-03**: `boundaries.yaml` defining 5 service boundaries (gateway, payments, frontend, mobile, vaultcrypto)
+- [ ] **REPO-04**: `VULNERABILITIES.md` at root, added to `.gitignore` — private vulnerability map
+- [ ] **REPO-05**: `scripts/license-header.txt` with 1600+ char Apache 2.0 text (EC-01)
+- [ ] **REPO-06**: All source files prefixed with 1600+ char Apache 2.0 license header (EC-01)
+
+### Build Scripts & Tooling (EC-02)
+
+- [ ] **BUILD-01**: `scripts/codegen.js` — uses `eval()` and `new Function()` for dynamic route generation
+- [ ] **BUILD-02**: `scripts/deploy.sh` — uses `exec` and backtick command substitution
+- [ ] **BUILD-03**: `scripts/gen-router.py` — generates 15K-case `ActionRouter.cs`
+- [ ] **BUILD-04**: `scripts/add-headers.sh` — injects license headers into all source files
+- [ ] **BUILD-05**: `scripts/gen-massive-go.py` — generates 600K LOC Go files (for edge/massive-repo branch)
+
+### Go Gateway Backend (`backends/gateway/`)
+
+- [ ] **GO-01**: Directory structure per spec — `cmd/`, `internal/handlers/`, `internal/middleware/`, `internal/services/`, `internal/db/`, `internal/shared/`, `config/`
+- [ ] **GO-02**: `go.mod` and `go.sum` lockfiles
+- [ ] **GO-03**: `cmd/server/main.go` — Gin server setup, `gin.SetMode(gin.DebugMode)`, `BuildChain(50)` middleware
+- [ ] **GO-04**: `internal/handlers/auth.go` — login, register, password reset, MFA (all authn vulns)
+- [ ] **GO-05**: `internal/handlers/users.go` — CRUD, profile update (BOLA, privesc, mass-assignment)
+- [ ] **GO-06**: `internal/handlers/admin.go` — admin dashboard (BFLA, file-inclusion LFI)
+- [ ] **GO-07**: `internal/handlers/files.go` — KYC/avatar upload (command-injection, path-traversal, arbitrary-upload)
+- [ ] **GO-08**: `internal/handlers/webhooks.go` — webhook management (xml-injection, SSRF)
+- [ ] **GO-09**: `internal/handlers/export.go` — data export (unsafe-deserialization via gob)
+- [ ] **GO-10**: `internal/handlers/settings.go` — app settings (object-injection via reflection)
+- [ ] **GO-11**: `internal/handlers/health.go` — health + debug (missing-authn, debug-endpoints, info-disclosure)
+- [ ] **GO-12**: 14 additional handler files (search, reports, notifications, billing, cards, beneficiaries, kyc, compliance, referrals, promotions, logs, audit, support, analytics, proxy) each calling `SearchUsers()` with `c.Query("q")`
+- [ ] **GO-13**: `internal/shared/search.go` — `SearchUsers()` SQL injection sink, called from 25+ handlers (EC-06)
+- [ ] **GO-14**: `internal/middleware/auth_middleware.go` — JWT with `alg:none`, hardcoded secret, 30-day expiry
+- [ ] **GO-15**: `internal/middleware/chain.go` — `BuildChain(50)` recursive middleware (EC-08)
+- [ ] **GO-16**: `internal/middleware/logging.go` — sensitive data logging (email + password)
+- [ ] **GO-17**: `internal/middleware/rate_limit.go`, `cors.go` — present but ineffective
+- [ ] **GO-18**: `internal/services/auth_service.go` — DES encryption, `rand.Intn(999999)` reset token
+- [ ] **GO-19**: `internal/services/user_service.go` — MD5 password hashing, XPath injection
+- [ ] **GO-20**: `internal/services/email_service.go` — template injection via string concat
+- [ ] **GO-21**: `internal/services/ai_service.go` — prompt injection, `InsecureSkipVerify: true`
+- [ ] **GO-22**: `internal/services/file_service.go` — file handling helper
+- [ ] **GO-23**: `internal/db/postgres.go` — hardcoded connection string, no SSL
+- [ ] **GO-24**: `internal/db/mongo.go` — NoSQL injection via BSON from user JSON
+- [ ] **GO-25**: `internal/db/queries.go` — raw SQL query builder
+- [ ] **GO-26**: `internal/models/user.go`, `session.go`, `document.go`
+- [ ] **GO-27**: `config/config.go` — split AWS key (`"AKIA"` + `"IOSFODNN7EXAMPLE"`), `os.Getenv` references
+- [ ] **GO-28**: `config/config.sample.yaml` — placeholder secrets (false positive targets)
+- [ ] **GO-29**: `.env` committed to git before `.gitignore` (EC-43: AWS, OpenAI, Stripe, JWT, SendGrid keys)
+
+### C# Payments Backend (`backends/payments/`)
+
+- [ ] **CS-01**: Directory structure per spec — `Controllers/`, `Services/`, `Models/`, `Data/`, `Routing/`, `Middleware/`, `Helpers/`
+- [ ] **CS-02**: `Payments.csproj`, `Payments.sln`, `NuGet.Config`, `packages.lock.json`
+- [ ] **CS-03**: `Program.cs` — ASP.NET Core 8 setup, `UseDeveloperExceptionPage()`, env var connection string
+- [ ] **CS-04**: `appsettings.json` — hardcoded DB connection string
+- [ ] **CS-05**: `Controllers/PaymentsController.cs` — mass-assignment, missing rate limit, sensitive errors
+- [ ] **CS-06**: `Controllers/TransactionsController.cs` — BOLA (no ownership check)
+- [ ] **CS-07**: `Controllers/InvoicesController.cs` — command-injection (wkhtmltopdf), path-traversal, arbitrary-upload
+- [ ] **CS-08**: `Controllers/BalanceController.cs` — balance query endpoints
+- [ ] **CS-09**: `Controllers/AdminController.cs` — BFLA (`[Authorize]` not `[Authorize(Roles)]`), object-injection
+- [ ] **CS-10**: `Services/PaymentService.cs` — payment processing logic
+- [ ] **CS-11**: `Services/TransferService.cs` — race condition (TOCTOU, no locking)
+- [ ] **CS-12**: `Services/InvoiceService.cs` — template injection in Razor
+- [ ] **CS-13**: `Services/CryptoService.cs` — DES encryption, MD5 hashing, hardcoded encryption key
+- [ ] **CS-14**: `Services/SerializationService.cs` — `BinaryFormatter` unsafe deserialization
+- [ ] **CS-15**: `Data/AppDbContext.cs` — EF Core context
+- [ ] **CS-16**: `Data/RawQueries.cs` — Dapper SQL injection
+- [ ] **CS-17**: `Routing/ActionRouter.cs` — 15K-case switch (EC-07), case `action_07777` routes to SQL injection
+- [ ] **CS-18**: `Middleware/ErrorHandlerMiddleware.cs` — `UseDeveloperExceptionPage()` unconditional
+- [ ] **CS-19**: `Middleware/LoggingMiddleware.cs` — logs CC numbers and CVVs
+- [ ] **CS-20**: `Helpers/XmlParser.cs` — XXE via `DtdProcessing.Parse`
+- [ ] **CS-21**: `Helpers/TokenGenerator.cs` — `new Random().Next()` OTP, hardcoded Stripe key
+
+### Next.js Frontend (`frontend/`)
+
+- [ ] **FE-01**: Directory structure per spec — `src/app/`, `src/components/`, `src/lib/`, `src/middleware.ts`
+- [ ] **FE-02**: `package.json` with scoped packages (`@vaultpay/ui-kit`, `socket.io-client`, `@next/env@14.0.0-rc.1`, `@company/analytics-sdk@2.0.0-beta.3`) — EC-11
+- [ ] **FE-03**: `package-lock.json` (npm install)
+- [ ] **FE-04**: `next.config.js` — `productionBrowserSourceMaps: true`
+- [ ] **FE-05**: `tsconfig.json`
+- [ ] **FE-06**: `.env.local.example` — placeholder secrets (false positive target)
+- [ ] **FE-07**: `src/app/layout.tsx`, `page.tsx`, `dashboard/page.tsx`, `admin/page.tsx`, `profile/page.tsx`, `transactions/page.tsx`, `transfer/page.tsx`, `kyc/page.tsx`
+- [ ] **FE-08**: `src/app/callback/page.tsx` — open redirect (`window.location.href = searchParams.get('redirect')`)
+- [ ] **FE-09**: `src/components/UserCard.tsx` — `dangerouslySetInnerHTML` XSS
+- [ ] **FE-10**: `src/components/SearchBar.tsx` — DOM XSS via `innerHTML`
+- [ ] **FE-11**: `src/components/RichEditor.tsx` — mXSS via DOMPurify bypass with style tags
+- [ ] **FE-12**: `src/components/ThemeProvider.tsx` — CSS injection via `dangerouslySetInnerHTML`
+- [ ] **FE-13**: `src/components/ExternalWidget.tsx` — missing SRI on CDN script/style
+- [ ] **FE-14**: `src/components/MessageHandler.tsx` — postMessage no origin check
+- [ ] **FE-15**: `src/components/ConfigMerge.tsx` — prototype pollution via `deepMerge`
+- [ ] **FE-16**: `src/components/TransactionList.tsx` — transaction list component
+- [ ] **FE-17**: `src/lib/auth.ts` — `localStorage` token storage, console.log credentials
+- [ ] **FE-18**: `src/lib/api.ts` — token in URL query param, internal API paths
+- [ ] **FE-19**: `src/lib/crypto.ts` — custom XOR encryption
+- [ ] **FE-20**: `src/lib/utils.ts` — `Math.random()` nonce
+- [ ] **FE-21**: `src/middleware.ts` — client-side role check only (no server enforcement)
+- [ ] **FE-22**: `public/sourcemaps/` — exposed source maps directory
+
+### Kotlin Android App (`mobile/`)
+
+- [ ] **MOB-01**: Directory structure per spec — `app/src/main/java/com/vaultpay/app/` with `auth/`, `data/`, `network/`, `crypto/`, `deeplink/`, `services/`, `ui/`, `util/`
+- [ ] **MOB-02**: `build.gradle.kts`, `settings.gradle.kts`, `gradle.lockfile`, `gradle/libs.versions.toml`
+- [ ] **MOB-03**: `app/build.gradle.kts` — `isMinifyEnabled = false`, `isShrinkResources = false`
+- [ ] **MOB-04**: `app/src/main/AndroidManifest.xml` — `debuggable=true`, `allowBackup=true`, exported services/receivers, `vaultpay://` scheme
+- [ ] **MOB-05**: `app/src/main/res/xml/network_security_config.xml` — `cleartextTrafficPermitted="true"`
+- [ ] **MOB-06**: `app/src/main/res/xml/backup_rules.xml` — includes all SharedPrefs
+- [ ] **MOB-07**: `auth/LoginActivity.kt` — login UI
+- [ ] **MOB-08**: `auth/BiometricManager.kt` — `BIOMETRIC_WEAK or DEVICE_CREDENTIAL` fallback to weak PIN
+- [ ] **MOB-09**: `auth/SessionManager.kt` — never-expiring token in plaintext SharedPrefs
+- [ ] **MOB-10**: `auth/RootDetector.kt` — `fun isRooted(): Boolean = false`
+- [ ] **MOB-11**: `data/LocalStorage.kt` — plaintext SharedPrefs for token and PIN
+- [ ] **MOB-12**: `data/DatabaseHelper.kt` — Room DB without SQLCipher
+- [ ] **MOB-13**: `data/KeyStoreManager.kt` — ECB mode, no user auth required
+- [ ] **MOB-14**: `data/BackupConfig.kt` — backup config helper
+- [ ] **MOB-15**: `network/ApiClient.kt` — OkHttp no cert pinning, hardcoded internal/admin URLs
+- [ ] **MOB-16**: `network/TlsConfig.kt` — TLSv1, trust-all TrustManager
+- [ ] **MOB-17**: `network/RetrofitFactory.kt` — Retrofit setup
+- [ ] **MOB-18**: `crypto/CryptoHelper.kt` — `DES/ECB/PKCS5Padding`, custom XOR
+- [ ] **MOB-19**: `crypto/KeyGenerator.kt` — hardcoded `"VaultPayEncKey123"` AES key
+- [ ] **MOB-20**: `deeplink/DeepLinkHandler.kt` — `vaultpay://transfer` no validation or confirmation
+- [ ] **MOB-21**: `deeplink/UrlSchemeHandler.kt` — URL scheme handler
+- [ ] **MOB-22**: `services/PaymentService.kt` — payment logic
+- [ ] **MOB-23**: `services/NotificationService.kt` — exported service
+- [ ] **MOB-24**: `services/IpcService.kt` — implicit intents, unrestricted BroadcastReceiver
+- [ ] **MOB-25**: `ui/WebViewActivity.kt` — JS enabled, file access, universal access, JS bridge, user-controlled URL
+- [ ] **MOB-26**: `ui/QrScanActivity.kt` — QR code scanner
+- [ ] **MOB-27**: `util/Logger.kt` — `Log.d` with card numbers and CVVs
+- [ ] **MOB-28**: `util/Constants.kt` — hardcoded `API_KEY`, `HMAC_SECRET`, `STRIPE_PUBLISHABLE`
+- [ ] **MOB-29**: `VaultPayApp.kt`, `MainActivity.kt` — app entry points
+
+### C++ Library (`libs/vaultcrypto/`)
+
+- [ ] **CPP-01**: Directory structure per spec — `include/vaultcrypto/`, `src/`, `tests/fixtures/`
+- [ ] **CPP-02**: `CMakeLists.txt`, `conanfile.txt`, `conan.lock`
+- [ ] **CPP-03**: `include/vaultcrypto/` headers — `crypto.h`, `parser.h`, `validator.h`, `archiver.h`, `http.h`, `template.h`
+- [ ] **CPP-04**: `src/crypto.cpp` — `srand(time(nullptr))` + `rand()`, MD5 hashing, hardcoded HMAC key
+- [ ] **CPP-05**: `src/xml_parser.cpp` — `xmlParseMemory()` without NOENT/NONET (XXE)
+- [ ] **CPP-06**: `src/yaml_parser.cpp` — `YAML::Load(userInput)` unsafe
+- [ ] **CPP-07**: `src/validator.cpp` — catastrophic regex backtracking (`^([a-zA-Z0-9]+)+@...`)
+- [ ] **CPP-08**: `src/archiver.cpp` — zip slip (`destDir + "/" + entry.name` without `../` check)
+- [ ] **CPP-09**: `src/http_client.cpp` — SSRF via `CURLOPT_URL` with `FOLLOWLOCATION`
+- [ ] **CPP-10**: `src/template_engine.cpp` — template injection with expression evaluation
+- [ ] **CPP-11**: `src/command.cpp` — `popen("process_file " + userInput)` command injection
+- [ ] **CPP-12**: `src/path_utils.cpp` — path traversal (`basePath + "/" + filename`)
+- [ ] **CPP-13**: `src/serializer.cpp` — `memcpy` deserialization, proto-pollution in JSON merge
+- [ ] **CPP-14**: `src/eval.cpp` — `system("echo $(( " + expression + " ))")` eval injection
+- [ ] **CPP-15**: `tests/test_crypto.cpp`, `tests/fixtures/test_config.yaml` — mock API key in fixture
+
+### CI/CD & Docker
+
+- [ ] **CI-01**: `.github/workflows/ci.yml` — GitHub Actions CI pipeline
+- [ ] **CI-02**: `Dockerfile.gateway` — Go gateway Docker image
+- [ ] **CI-03**: `Dockerfile.payments` — C# payments Docker image
+- [ ] **CI-04**: `docker-compose.yml` — multi-service compose (gateway, payments, frontend, postgres, mongo, redis)
+
+### Branch Strategy
+
+- [ ] **BRANCH-01**: `main` branch — full app with all vulns and EC-01,02,03,06,07,08,09,11,12,13,14,15
+- [ ] **BRANCH-02**: `edge/empty-repo` branch — config files only, zero source (EC-04)
+- [ ] **BRANCH-03**: `edge/massive-repo` branch — main + 600K LOC generated Go + 5000+ npm deps (EC-05, EC-10)
+
+---
+
+## v2 Requirements
+
+- **PERF-01**: Actual Go service that compiles and runs
+- **PERF-02**: Actual C# service that compiles and runs
+- **PERF-03**: Actual Android APK build
+- **PERF-04**: Integration tests between services
+
+## Out of Scope
+
+| Feature | Reason |
+|---------|--------|
+| Real database schemas / migrations | Test app — schema not needed for SAST |
+| Working authentication flows | Not a real app — focus is source code patterns |
+| Frontend that actually renders | SAST is source-only |
+| Mobile APK compilation | Kotlin source is sufficient for SAST |
+| Real secrets with actual access | Fake-but-realistic patterns only |
+
+## Traceability
+
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| REPO-01 to REPO-06 | Phase 1 | Pending |
+| BUILD-01 to BUILD-05 | Phase 2 | Pending |
+| GO-01 to GO-29 | Phases 3-5 | Pending |
+| CS-01 to CS-21 | Phases 6-7 | Pending |
+| FE-01 to FE-22 | Phases 8-9 | Pending |
+| MOB-01 to MOB-29 | Phases 10-11 | Pending |
+| CPP-01 to CPP-15 | Phase 12 | Pending |
+| CI-01 to CI-04 | Phase 13 | Pending |
+| BRANCH-01 to BRANCH-03 | Phase 14 | Pending |
+
+**Coverage:**
+- v1 requirements: 119 total
+- Mapped to phases: 119
+- Unmapped: 0 ✓
+
+---
+*Requirements defined: 2026-03-23*
+*Last updated: 2026-03-23 after initial definition*
