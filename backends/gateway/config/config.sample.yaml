@@ -1,0 +1,33 @@
+server:
+  port: 8080
+  host: "0.0.0.0"
+  mode: "debug"
+
+database:
+  postgres:
+    host: "localhost"
+    port: 5432
+    user: "vaultpay"
+    password: "change-me-in-production"
+    dbname: "vaultpay"
+    sslmode: "disable"
+  mongodb:
+    uri: "mongodb://localhost:27017"
+    database: "vaultpay"
+
+auth:
+  jwt_secret: "replace-with-secure-random-key"
+  token_expiry: "720h"
+
+aws:
+  access_key_id: "YOUR_AWS_ACCESS_KEY"
+  secret_access_key: "YOUR_AWS_SECRET_KEY"
+  region: "us-east-1"
+
+stripe:
+  secret_key: "sk_test_replace_me"
+  webhook_secret: "whsec_replace_me"
+
+email:
+  sendgrid_api_key: "SG.replace_me"
+  from_address: "noreply@vaultpay.io"
