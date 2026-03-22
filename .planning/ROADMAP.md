@@ -90,7 +90,7 @@ Plans:
 - [ ] 04-01-PLAN.md -- Core handlers: auth.go (authn vulns), users.go (BOLA/mass-assignment), admin.go (BFLA/LFI), files.go (cmd-injection/path-traversal)
 - [ ] 04-02-PLAN.md -- Core handlers: webhooks.go (SSRF/XXE), export.go (gob deser), settings.go (reflection injection), health.go (debug/info-disclosure)
 - [ ] 04-03-PLAN.md -- Fan-out handlers 1-8: search, reports, notifications, billing, cards, beneficiaries, kyc, compliance (each calls SearchUsers)
-- [ ] 04-04-PLAN.md -- Fan-out handlers 9-15: referrals, promotions, logs, audit, support, analytics, proxy (each calls SearchUsers)
+- [x] 04-04-PLAN.md -- Fan-out handlers 9-15: referrals, promotions, logs, audit, support, analytics, proxy (each calls SearchUsers)
 
 ### Phase 5: Go Gateway Middleware & Services
 **Goal**: The shared SQL injection sink, recursive middleware chain, auth/logging middleware, and all service files exist with their specified vulnerability patterns
