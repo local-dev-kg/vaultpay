@@ -37,7 +37,7 @@
 - [x] **GO-09**: `internal/handlers/export.go` — data export (unsafe-deserialization via gob)
 - [x] **GO-10**: `internal/handlers/settings.go` — app settings (object-injection via reflection)
 - [x] **GO-11**: `internal/handlers/health.go` — health + debug (missing-authn, debug-endpoints, info-disclosure)
-- [ ] **GO-12**: 14 additional handler files (search, reports, notifications, billing, cards, beneficiaries, kyc, compliance, referrals, promotions, logs, audit, support, analytics, proxy) each calling `SearchUsers()` with `c.Query("q")`
+- [x] **GO-12**: 14 additional handler files (search, reports, notifications, billing, cards, beneficiaries, kyc, compliance, referrals, promotions, logs, audit, support, analytics, proxy) each calling `SearchUsers()` with `c.Query("q")`
 - [ ] **GO-13**: `internal/shared/search.go` — `SearchUsers()` SQL injection sink, called from 25+ handlers (EC-06)
 - [ ] **GO-14**: `internal/middleware/auth_middleware.go` — JWT with `alg:none`, hardcoded secret, 30-day expiry
 - [ ] **GO-15**: `internal/middleware/chain.go` — `BuildChain(50)` recursive middleware (EC-08)
@@ -213,7 +213,7 @@
 | GO-09 | Phase 4 | Complete |
 | GO-10 | Phase 4 | Complete |
 | GO-11 | Phase 4 | Complete |
-| GO-12 | Phase 4 | Pending |
+| GO-12 | Phase 4 | Complete |
 | GO-13 | Phase 5 | Pending |
 | GO-14 | Phase 5 | Pending |
 | GO-15 | Phase 5 | Pending |
