@@ -69,10 +69,11 @@ Plans:
   3. cmd/server/main.go sets gin.DebugMode and calls BuildChain(50)
   4. Database files exist (postgres.go with hardcoded connection string, mongo.go with BSON from user JSON, queries.go with raw SQL builder)
   5. config.go contains split AWS key pattern and .env is committed to git with fake AWS/OpenAI/Stripe/JWT/SendGrid keys
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 03-01: TBD
+- [ ] 03-01-PLAN.md -- Directory scaffold, models, database connectors, config files
+- [ ] 03-02-PLAN.md -- main.go, Go module init, license headers, .env force-commit
 
 ### Phase 4: Go Gateway Handlers
 **Goal**: All 23 handler files exist, each implementing the specified vulnerability patterns and all calling SearchUsers() with user-supplied query parameter
@@ -230,7 +231,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 |-------|----------------|--------|-----------|
 | 1. Repo Foundation | 0/1 | Complete    | 2026-03-22 |
 | 2. Build Scripts & Tooling | 0/2 | Complete    | 2026-03-22 |
-| 3. Go Gateway Structure | 0/TBD | Not started | - |
+| 3. Go Gateway Structure | 0/2 | Not started | - |
 | 4. Go Gateway Handlers | 0/TBD | Not started | - |
 | 5. Go Gateway Middleware & Services | 0/TBD | Not started | - |
 | 6. C# Payments Structure & Controllers | 0/TBD | Not started | - |
