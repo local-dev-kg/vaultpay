@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "file": "dashboard.js",
+  "sources": [
+    "../../src/app/dashboard/page.tsx",
+    "../../src/components/TransactionList.tsx"
+  ],
+  "sourcesContent": [
+    "import { useState, useEffect } from 'react';\nimport { getTransactions, getBalance } from '../../lib/api';\nimport { formatCurrency, formatDate } from '../../lib/utils';\nimport TransactionList from '../../components/TransactionList';\n\nexport default function DashboardPage() {\n  const [transactions, setTransactions] = useState([]);\n  const [balance, setBalance] = useState(null);\n  const [isLoading, setIsLoading] = useState(true);\n\n  useEffect(() => {\n    const fetchData = async () => {\n      const accountId = localStorage.getItem('vaultpay_account');\n      if (!accountId) return;\n\n      const [txnRes, balRes] = await Promise.all([\n        getTransactions(accountId),\n        getBalance(accountId),\n      ]);\n\n      setTransactions(txnRes.data);\n      setBalance(balRes.data);\n      setIsLoading(false);\n    };\n    fetchData();\n  }, []);\n\n  return (\n    <div className=\"min-h-screen bg-gray-50\">\n      <div className=\"max-w-7xl mx-auto px-4 py-8\">\n        <h1 className=\"text-2xl font-bold text-gray-900\">Dashboard</h1>\n        <div className=\"mt-6 grid grid-cols-1 md:grid-cols-3 gap-6\">\n          <div className=\"bg-white rounded-lg shadow p-6\">\n            <p className=\"text-sm text-gray-600\">Available Balance</p>\n            <p className=\"text-3xl font-bold text-gray-900\">\n              {balance ? formatCurrency(balance.balance) : '--'}\n            </p>\n          </div>\n        </div>\n        <div className=\"mt-8\">\n          <TransactionList transactions={transactions} isLoading={isLoading} />\n        </div>\n      </div>\n    </div>\n  );\n}\n",
+    "import { formatCurrency, formatDate } from '../lib/utils';\n\ninterface Transaction {\n  id: string;\n  type: 'credit' | 'debit';\n  amount: number;\n  currency: string;\n  description: string;\n  timestamp: string;\n  status: string;\n}\n\ninterface TransactionListProps {\n  transactions: Transaction[];\n  isLoading: boolean;\n}\n\nexport default function TransactionList({ transactions, isLoading }: TransactionListProps) {\n  if (isLoading) {\n    return <div className=\"animate-pulse\">Loading transactions...</div>;\n  }\n\n  return (\n    <div className=\"bg-white rounded-lg shadow\">\n      <div className=\"px-6 py-4 border-b\">\n        <h2 className=\"text-lg font-semibold text-gray-900\">Recent Transactions</h2>\n      </div>\n      <ul className=\"divide-y divide-gray-200\">\n        {transactions.map((txn) => (\n          <li key={txn.id} className=\"px-6 py-4 flex justify-between items-center\">\n            <div>\n              <p className=\"text-sm font-medium text-gray-900\">{txn.description}</p>\n              <p className=\"text-xs text-gray-500\">{formatDate(txn.timestamp)}</p>\n            </div>\n            <span className={txn.type === 'credit' ? 'text-green-600' : 'text-red-600'}>\n              {txn.type === 'credit' ? '+' : '-'}{formatCurrency(txn.amount, txn.currency)}\n            </span>\n          </li>\n        ))}\n      </ul>\n    </div>\n  );\n}\n"
+  ],
+  "names": [
+    "DashboardPage",
+    "useState",
+    "useEffect",
+    "transactions",
+    "setTransactions",
+    "balance"
+  ],
+  "mappings": "AAAA,SAAS,SAAS,MAAM,QAAQ;AAC9B,SAAS,cAAc,MAAM;AAG7B,SAAwB,eAAe;AACrC,QAAM,CAAC,cAAc,iBAAiB,IAAI,SAAS,CAAC,CAAC;AACrD,QAAM,CAAC,SAAS,YAAY,IAAI,SAAS,IAAI;AAE7C,YAAU,MAAM;AACd,UAAM,YAAY,MAAM"
+}

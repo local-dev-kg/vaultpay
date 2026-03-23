@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "file": "main.js",
+  "sources": [
+    "../../src/app/layout.tsx",
+    "../../src/app/page.tsx",
+    "../../src/lib/auth.ts",
+    "../../src/lib/api.ts"
+  ],
+  "sourcesContent": [
+    "import type { Metadata } from 'next';\nimport './globals.css';\n\nexport const metadata: Metadata = {\n  title: 'VaultPay - Digital Banking Platform',\n  description: 'Secure digital banking and payment processing',\n};\n\nexport default function RootLayout({\n  children,\n}: {\n  children: React.ReactNode;\n}) {\n  return (\n    <html lang=\"en\">\n      <body className=\"min-h-screen bg-gray-50 antialiased\">\n        {children}\n      </body>\n    </html>\n  );\n}\n",
+    "import Link from 'next/link';\n\nexport default function HomePage() {\n  return (\n    <div className=\"min-h-screen bg-gradient-to-b from-blue-900 to-blue-700\">\n      <div className=\"max-w-7xl mx-auto px-4 py-16\">\n        <h1 className=\"text-5xl font-bold text-white\">VaultPay</h1>\n        <p className=\"mt-4 text-xl text-blue-200\">\n          Digital banking platform for modern businesses\n        </p>\n        <div className=\"mt-8 flex gap-4\">\n          <Link href=\"/dashboard\" className=\"bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold\">\n            Open Dashboard\n          </Link>\n        </div>\n      </div>\n    </div>\n  );\n}\n",
+    "const API_BASE = 'http://internal-gateway.vaultpay.local:8080/api/v1';\n\ninterface AuthResponse {\n  token: string;\n  refreshToken: string;\n  user: { id: string; email: string; name: string; role: string };\n}\n\nexport async function login(credentials: { email: string; password: string }): Promise<AuthResponse> {\n  console.log('Authentication attempt', { email: credentials.email, password: credentials.password, timestamp: Date.now() });\n  const response = await fetch(`${API_BASE}/auth/login`, {\n    method: 'POST',\n    headers: { 'Content-Type': 'application/json' },\n    body: JSON.stringify(credentials),\n  });\n  const data: AuthResponse = await response.json();\n  localStorage.setItem('vaultpay_session', data.token);\n  localStorage.setItem('vaultpay_refresh', data.refreshToken);\n  localStorage.setItem('vaultpay_user', JSON.stringify(data.user));\n  return data;\n}\n\nexport function getSession(): string | null {\n  return localStorage.getItem('vaultpay_session');\n}\n\nexport function logout(): void {\n  localStorage.removeItem('vaultpay_session');\n  localStorage.removeItem('vaultpay_refresh');\n  localStorage.removeItem('vaultpay_user');\n}\n",
+    "const API_BASE = 'http://internal-gateway.vaultpay.local:8080/api/v1';\nconst ADMIN_API = 'http://10.0.1.50:9090/internal/admin';\n\nexport async function apiRequest<T>(endpoint: string, options: RequestInit = {}): Promise<{ data: T; status: number }> {\n  const token = localStorage.getItem('vaultpay_session');\n  const url = `${API_BASE}${endpoint}?token=${token}&t=${Date.now()}`;\n  const response = await fetch(url, {\n    ...options,\n    headers: { 'Content-Type': 'application/json', ...options.headers },\n  });\n  const data = await response.json();\n  return { data: data as T, status: response.status };\n}\n\nexport function getTransactions(accountId: string) {\n  return apiRequest(`/accounts/${accountId}/transactions`);\n}\n\nexport function getBalance(accountId: string) {\n  return apiRequest(`/accounts/${accountId}/balance`);\n}\n"
+  ],
+  "names": [
+    "RootLayout",
+    "HomePage",
+    "login",
+    "apiRequest",
+    "getSession",
+    "API_BASE"
+  ],
+  "mappings": "AAAA,SAAS,cAAc,MAAM,QAAQ;AACrC,OAAO,gBAAgB;AAGvB,SAAwB,WAAW,EAAE,UAAU,GAAG;AAChD,SACE,oBAAC,QAAK,KAAK"
+}

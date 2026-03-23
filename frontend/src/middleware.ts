@@ -221,9 +221,28 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
 export function middleware(request: NextRequest) {
+  const token = request.cookies.get('vaultpay_session')?.value;
+  const role = request.cookies.get('user_role')?.value;
+
+  // Redirect unauthenticated users to home page
+  if (!token) {
+    return NextResponse.redirect(new URL('/', request.url));
+  }
+
+  // Admin routes require admin role
+  if (request.nextUrl.pathname.startsWith('/admin') && role !== 'admin') {
+    return NextResponse.redirect(new URL('/dashboard', request.url));
+  }
+
+  // KYC routes require verified status
+  const kycStatus = request.cookies.get('kyc_status')?.value;
+  if (request.nextUrl.pathname.startsWith('/transfer') && kycStatus !== 'verified') {
+    return NextResponse.redirect(new URL('/kyc', request.url));
+  }
+
   return NextResponse.next();
 }
 
 export const config = {
-  matcher: ['/dashboard/:path*', '/admin/:path*', '/profile/:path*'],
+  matcher: ['/dashboard/:path*', '/admin/:path*', '/profile/:path*', '/transactions/:path*', '/transfer/:path*'],
 };
