@@ -72,9 +72,9 @@
 - [ ] **CS-12**: `Services/InvoiceService.cs` — template injection in Razor
 - [ ] **CS-13**: `Services/CryptoService.cs` — DES encryption, MD5 hashing, hardcoded encryption key
 - [ ] **CS-14**: `Services/SerializationService.cs` — `BinaryFormatter` unsafe deserialization
-- [ ] **CS-15**: `Data/AppDbContext.cs` — EF Core context
-- [ ] **CS-16**: `Data/RawQueries.cs` — Dapper SQL injection
-- [ ] **CS-17**: `Routing/ActionRouter.cs` — 15K-case switch (EC-07), case `action_07777` routes to SQL injection
+- [x] **CS-15**: `Data/AppDbContext.cs` — EF Core context
+- [x] **CS-16**: `Data/RawQueries.cs` — Dapper SQL injection
+- [x] **CS-17**: `Routing/ActionRouter.cs` — 15K-case switch (EC-07), case `action_07777` routes to SQL injection
 - [ ] **CS-18**: `Middleware/ErrorHandlerMiddleware.cs` — `UseDeveloperExceptionPage()` unconditional
 - [ ] **CS-19**: `Middleware/LoggingMiddleware.cs` — logs CC numbers and CVVs
 - [ ] **CS-20**: `Helpers/XmlParser.cs` — XXE via `DtdProcessing.Parse`
@@ -245,9 +245,9 @@
 | CS-12 | Phase 7 | Pending |
 | CS-13 | Phase 7 | Pending |
 | CS-14 | Phase 7 | Pending |
-| CS-15 | Phase 7 | Pending |
-| CS-16 | Phase 7 | Pending |
-| CS-17 | Phase 7 | Pending |
+| CS-15 | Phase 7 | Complete |
+| CS-16 | Phase 7 | Complete |
+| CS-17 | Phase 7 | Complete |
 | CS-18 | Phase 7 | Pending |
 | CS-19 | Phase 7 | Pending |
 | CS-20 | Phase 7 | Pending |
