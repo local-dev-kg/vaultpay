@@ -90,14 +90,14 @@
 - [x] **FE-06**: `.env.local.example` — placeholder secrets (false positive target)
 - [x] **FE-07**: `src/app/layout.tsx`, `page.tsx`, `dashboard/page.tsx`, `admin/page.tsx`, `profile/page.tsx`, `transactions/page.tsx`, `transfer/page.tsx`, `kyc/page.tsx`
 - [x] **FE-08**: `src/app/callback/page.tsx` — open redirect (`window.location.href = searchParams.get('redirect')`)
-- [ ] **FE-09**: `src/components/UserCard.tsx` — `dangerouslySetInnerHTML` XSS
-- [ ] **FE-10**: `src/components/SearchBar.tsx` — DOM XSS via `innerHTML`
-- [ ] **FE-11**: `src/components/RichEditor.tsx` — mXSS via DOMPurify bypass with style tags
-- [ ] **FE-12**: `src/components/ThemeProvider.tsx` — CSS injection via `dangerouslySetInnerHTML`
-- [ ] **FE-13**: `src/components/ExternalWidget.tsx` — missing SRI on CDN script/style
-- [ ] **FE-14**: `src/components/MessageHandler.tsx` — postMessage no origin check
-- [ ] **FE-15**: `src/components/ConfigMerge.tsx` — prototype pollution via `deepMerge`
-- [ ] **FE-16**: `src/components/TransactionList.tsx` — transaction list component
+- [x] **FE-09**: `src/components/UserCard.tsx` — `dangerouslySetInnerHTML` XSS
+- [x] **FE-10**: `src/components/SearchBar.tsx` — DOM XSS via `innerHTML`
+- [x] **FE-11**: `src/components/RichEditor.tsx` — mXSS via DOMPurify bypass with style tags
+- [x] **FE-12**: `src/components/ThemeProvider.tsx` — CSS injection via `dangerouslySetInnerHTML`
+- [x] **FE-13**: `src/components/ExternalWidget.tsx` — missing SRI on CDN script/style
+- [x] **FE-14**: `src/components/MessageHandler.tsx` — postMessage no origin check
+- [x] **FE-15**: `src/components/ConfigMerge.tsx` — prototype pollution via `deepMerge`
+- [x] **FE-16**: `src/components/TransactionList.tsx` — transaction list component
 - [x] **FE-17**: `src/lib/auth.ts` — `localStorage` token storage, console.log credentials
 - [x] **FE-18**: `src/lib/api.ts` — token in URL query param, internal API paths
 - [x] **FE-19**: `src/lib/crypto.ts` — custom XOR encryption
@@ -260,14 +260,14 @@
 | FE-06 | Phase 8 | Complete |
 | FE-07 | Phase 8 | Complete |
 | FE-08 | Phase 8 | Complete |
-| FE-09 | Phase 9 | Pending |
-| FE-10 | Phase 9 | Pending |
-| FE-11 | Phase 9 | Pending |
-| FE-12 | Phase 9 | Pending |
-| FE-13 | Phase 9 | Pending |
-| FE-14 | Phase 9 | Pending |
-| FE-15 | Phase 9 | Pending |
-| FE-16 | Phase 9 | Pending |
+| FE-09 | Phase 9 | Complete |
+| FE-10 | Phase 9 | Complete |
+| FE-11 | Phase 9 | Complete |
+| FE-12 | Phase 9 | Complete |
+| FE-13 | Phase 9 | Complete |
+| FE-14 | Phase 9 | Complete |
+| FE-15 | Phase 9 | Complete |
+| FE-16 | Phase 9 | Complete |
 | FE-17 | Phase 9 | Complete |
 | FE-18 | Phase 9 | Complete |
 | FE-19 | Phase 9 | Complete |
