@@ -98,12 +98,12 @@
 - [ ] **FE-14**: `src/components/MessageHandler.tsx` — postMessage no origin check
 - [ ] **FE-15**: `src/components/ConfigMerge.tsx` — prototype pollution via `deepMerge`
 - [ ] **FE-16**: `src/components/TransactionList.tsx` — transaction list component
-- [ ] **FE-17**: `src/lib/auth.ts` — `localStorage` token storage, console.log credentials
-- [ ] **FE-18**: `src/lib/api.ts` — token in URL query param, internal API paths
-- [ ] **FE-19**: `src/lib/crypto.ts` — custom XOR encryption
-- [ ] **FE-20**: `src/lib/utils.ts` — `Math.random()` nonce
-- [ ] **FE-21**: `src/middleware.ts` — client-side role check only (no server enforcement)
-- [ ] **FE-22**: `public/sourcemaps/` — exposed source maps directory
+- [x] **FE-17**: `src/lib/auth.ts` — `localStorage` token storage, console.log credentials
+- [x] **FE-18**: `src/lib/api.ts` — token in URL query param, internal API paths
+- [x] **FE-19**: `src/lib/crypto.ts` — custom XOR encryption
+- [x] **FE-20**: `src/lib/utils.ts` — `Math.random()` nonce
+- [x] **FE-21**: `src/middleware.ts` — client-side role check only (no server enforcement)
+- [x] **FE-22**: `public/sourcemaps/` — exposed source maps directory
 
 ### Kotlin Android App (`mobile/`)
 
@@ -268,12 +268,12 @@
 | FE-14 | Phase 9 | Pending |
 | FE-15 | Phase 9 | Pending |
 | FE-16 | Phase 9 | Pending |
-| FE-17 | Phase 9 | Pending |
-| FE-18 | Phase 9 | Pending |
-| FE-19 | Phase 9 | Pending |
-| FE-20 | Phase 9 | Pending |
-| FE-21 | Phase 9 | Pending |
-| FE-22 | Phase 9 | Pending |
+| FE-17 | Phase 9 | Complete |
+| FE-18 | Phase 9 | Complete |
+| FE-19 | Phase 9 | Complete |
+| FE-20 | Phase 9 | Complete |
+| FE-21 | Phase 9 | Complete |
+| FE-22 | Phase 9 | Complete |
 | MOB-01 | Phase 10 | Pending |
 | MOB-02 | Phase 10 | Pending |
 | MOB-03 | Phase 10 | Pending |
