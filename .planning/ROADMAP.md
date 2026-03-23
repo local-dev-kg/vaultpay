@@ -101,10 +101,11 @@ Plans:
   2. Middleware files exist: auth_middleware.go (JWT alg:none, hardcoded secret, 30-day expiry), chain.go (BuildChain(50) recursive, EC-08), logging.go (logs email+password), rate_limit.go and cors.go (present but ineffective)
   3. Service files exist: auth_service.go (DES, weak reset token), user_service.go (MD5, XPath injection), email_service.go (template injection), ai_service.go (prompt injection, InsecureSkipVerify), file_service.go
   4. All files start with the 1600+ char Apache 2.0 license header with no vulnerability markers
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 05-01: TBD
+- [ ] 05-01-PLAN.md -- Shared SearchUsers SQL sink, chain.go recursive replacement, auth/logging/rate-limit/cors middleware
+- [ ] 05-02-PLAN.md -- Service files: auth (DES), user (MD5/XPath), email (template injection), AI (InsecureSkipVerify), file (path traversal)
 
 ### Phase 6: C# Payments Structure & Controllers
 **Goal**: The C# payments service is scaffolded with project files, Program.cs, configuration, and all 5 controller files implementing their specified vulnerability patterns
@@ -236,7 +237,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 2. Build Scripts & Tooling | 0/2 | Complete    | 2026-03-22 |
 | 3. Go Gateway Structure | 2/2 | Complete    | 2026-03-22 |
 | 4. Go Gateway Handlers | 4/4 | Complete    | 2026-03-22 |
-| 5. Go Gateway Middleware & Services | 0/TBD | Not started | - |
+| 5. Go Gateway Middleware & Services | 0/2 | Not started | - |
 | 6. C# Payments Structure & Controllers | 0/TBD | Not started | - |
 | 7. C# Payments Services, Data & Helpers | 0/TBD | Not started | - |
 | 8. Next.js Frontend Structure & Pages | 0/TBD | Not started | - |
