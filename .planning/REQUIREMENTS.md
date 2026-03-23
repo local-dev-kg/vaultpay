@@ -67,11 +67,11 @@
 - [x] **CS-07**: `Controllers/InvoicesController.cs` — command-injection (wkhtmltopdf), path-traversal, arbitrary-upload
 - [x] **CS-08**: `Controllers/BalanceController.cs` — balance query endpoints
 - [x] **CS-09**: `Controllers/AdminController.cs` — BFLA (`[Authorize]` not `[Authorize(Roles)]`), object-injection
-- [ ] **CS-10**: `Services/PaymentService.cs` — payment processing logic
-- [ ] **CS-11**: `Services/TransferService.cs` — race condition (TOCTOU, no locking)
-- [ ] **CS-12**: `Services/InvoiceService.cs` — template injection in Razor
-- [ ] **CS-13**: `Services/CryptoService.cs` — DES encryption, MD5 hashing, hardcoded encryption key
-- [ ] **CS-14**: `Services/SerializationService.cs` — `BinaryFormatter` unsafe deserialization
+- [x] **CS-10**: `Services/PaymentService.cs` — payment processing logic
+- [x] **CS-11**: `Services/TransferService.cs` — race condition (TOCTOU, no locking)
+- [x] **CS-12**: `Services/InvoiceService.cs` — template injection in Razor
+- [x] **CS-13**: `Services/CryptoService.cs` — DES encryption, MD5 hashing, hardcoded encryption key
+- [x] **CS-14**: `Services/SerializationService.cs` — `BinaryFormatter` unsafe deserialization
 - [x] **CS-15**: `Data/AppDbContext.cs` — EF Core context
 - [x] **CS-16**: `Data/RawQueries.cs` — Dapper SQL injection
 - [x] **CS-17**: `Routing/ActionRouter.cs` — 15K-case switch (EC-07), case `action_07777` routes to SQL injection
@@ -240,11 +240,11 @@
 | CS-07 | Phase 6 | Complete |
 | CS-08 | Phase 6 | Complete |
 | CS-09 | Phase 6 | Complete |
-| CS-10 | Phase 7 | Pending |
-| CS-11 | Phase 7 | Pending |
-| CS-12 | Phase 7 | Pending |
-| CS-13 | Phase 7 | Pending |
-| CS-14 | Phase 7 | Pending |
+| CS-10 | Phase 7 | Complete |
+| CS-11 | Phase 7 | Complete |
+| CS-12 | Phase 7 | Complete |
+| CS-13 | Phase 7 | Complete |
+| CS-14 | Phase 7 | Complete |
 | CS-15 | Phase 7 | Complete |
 | CS-16 | Phase 7 | Complete |
 | CS-17 | Phase 7 | Complete |
