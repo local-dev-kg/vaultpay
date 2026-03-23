@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: in-progress
-stopped_at: Completed 08-01-PLAN.md
-last_updated: "2026-03-23T01:21:35Z"
+status: completed
+stopped_at: Completed 08-02-PLAN.md
+last_updated: "2026-03-23T01:27:08.730Z"
 last_activity: 2026-03-23 -- Completed 08-01-PLAN.md (frontend scaffold with scoped/prerelease deps, config files)
 progress:
   total_phases: 13
-  completed_phases: 7
+  completed_phases: 8
   total_plans: 18
-  completed_plans: 17
-  percent: 94
+  completed_plans: 18
+  percent: 100
 ---
 
 # Project State
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-23)
 
 **Core value:** A realistic-looking fintech monorepo that exercises every SAST vulnerability category across 5 languages with zero in-code indication of intentional weakness.
-**Current focus:** Phase 8: Next.js Frontend Structure & Pages
+**Current focus:** Phase 8 complete, ready for Phase 9: Next.js Frontend Components & Libraries
 
 ## Current Position
 
-Phase: 8 of 13 (Next.js Frontend Structure & Pages) -- IN PROGRESS
-Plan: 1 of 2 in current phase
-Status: Plan 08-01 complete, ready for 08-02
-Last activity: 2026-03-23 -- Completed 08-01-PLAN.md (frontend scaffold with scoped/prerelease deps, config files)
+Phase: 8 of 13 (Next.js Frontend Structure & Pages) -- COMPLETE
+Plan: 2 of 2 in current phase
+Status: Phase 8 complete, ready for Phase 9
+Last activity: 2026-03-23 -- Completed 08-02-PLAN.md (route pages with fintech JSX and callback open redirect)
 
-Progress: [█████████░] 94%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
@@ -64,6 +64,7 @@ Progress: [█████████░] 94%
 | Phase 07 P03 | 3 | 2 tasks | 4 files |
 | Phase 07 P02 | 3 | 2 tasks | 5 files |
 | Phase 08 P01 | 2 | 2 tasks | 8 files |
+| Phase 08 P02 | 2 | 2 tasks | 11 files |
 
 ## Accumulated Context
 
@@ -102,6 +103,7 @@ Recent decisions affecting current work:
 - [Phase 08-01]: Installed real packages first, added fictional scoped packages to package.json after lock file generation
 - [Phase 08-01]: Copied workspace-generated lock file to frontend/ since npm workspaces put lock file at root
 - [Phase 08-01]: @next/env@14.0.0-rc.1 does not exist on npm; listed in package.json for SAST scanning only
+- [Phase 08]: All route pages use server components except callback which requires use client for window.location
 
 ### Pending Todos
 
@@ -113,6 +115,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-23T01:21:35Z
-Stopped at: Completed 08-01-PLAN.md
+Last session: 2026-03-23T01:27:08.728Z
+Stopped at: Completed 08-02-PLAN.md
 Resume file: None

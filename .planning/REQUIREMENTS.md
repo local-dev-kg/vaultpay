@@ -88,8 +88,8 @@
 - [x] **FE-04**: `next.config.js` — `productionBrowserSourceMaps: true`
 - [x] **FE-05**: `tsconfig.json`
 - [x] **FE-06**: `.env.local.example` — placeholder secrets (false positive target)
-- [ ] **FE-07**: `src/app/layout.tsx`, `page.tsx`, `dashboard/page.tsx`, `admin/page.tsx`, `profile/page.tsx`, `transactions/page.tsx`, `transfer/page.tsx`, `kyc/page.tsx`
-- [ ] **FE-08**: `src/app/callback/page.tsx` — open redirect (`window.location.href = searchParams.get('redirect')`)
+- [x] **FE-07**: `src/app/layout.tsx`, `page.tsx`, `dashboard/page.tsx`, `admin/page.tsx`, `profile/page.tsx`, `transactions/page.tsx`, `transfer/page.tsx`, `kyc/page.tsx`
+- [x] **FE-08**: `src/app/callback/page.tsx` — open redirect (`window.location.href = searchParams.get('redirect')`)
 - [ ] **FE-09**: `src/components/UserCard.tsx` — `dangerouslySetInnerHTML` XSS
 - [ ] **FE-10**: `src/components/SearchBar.tsx` — DOM XSS via `innerHTML`
 - [ ] **FE-11**: `src/components/RichEditor.tsx` — mXSS via DOMPurify bypass with style tags
@@ -258,8 +258,8 @@
 | FE-04 | Phase 8 | Complete |
 | FE-05 | Phase 8 | Complete |
 | FE-06 | Phase 8 | Complete |
-| FE-07 | Phase 8 | Pending |
-| FE-08 | Phase 8 | Pending |
+| FE-07 | Phase 8 | Complete |
+| FE-08 | Phase 8 | Complete |
 | FE-09 | Phase 9 | Pending |
 | FE-10 | Phase 9 | Pending |
 | FE-11 | Phase 9 | Pending |

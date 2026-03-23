@@ -19,7 +19,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 5: Go Gateway Middleware & Services** - Shared search sink, middleware chain, auth/logging/rate-limit middleware, all service files (completed 2026-03-23)
 - [x] **Phase 6: C# Payments Structure & Controllers** - Directory scaffold, project/solution files, Program.cs, appsettings, all 5 controllers (completed 2026-03-23)
 - [ ] **Phase 7: C# Payments Services, Data & Helpers** - Payment/transfer/invoice/crypto/serialization services, DB context, raw queries, ActionRouter, middleware, helpers
-- [ ] **Phase 8: Next.js Frontend Structure & Pages** - Directory scaffold, package.json with scoped/prerelease deps, config files, all route pages, callback redirect
+- [x] **Phase 8: Next.js Frontend Structure & Pages** - Directory scaffold, package.json with scoped/prerelease deps, config files, all route pages, callback redirect (completed 2026-03-23)
 - [ ] **Phase 9: Next.js Frontend Components & Libraries** - All 8 vulnerable components, lib modules, middleware, exposed sourcemaps
 - [ ] **Phase 10: Kotlin Mobile Structure & Config** - Directory scaffold, Gradle files, AndroidManifest, XML configs, app entry points
 - [ ] **Phase 11: Kotlin Mobile Features** - Auth, data storage, network, crypto, deeplinks, services, UI, and utility modules
@@ -243,7 +243,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 5. Go Gateway Middleware & Services | 2/2 | Complete   | 2026-03-23 |
 | 6. C# Payments Structure & Controllers | 2/2 | Complete   | 2026-03-23 |
 | 7. C# Payments Services, Data & Helpers | 3/3 | Complete   | 2026-03-23 |
-| 8. Next.js Frontend Structure & Pages | 0/2 | Not started | - |
+| 8. Next.js Frontend Structure & Pages | 2/2 | Complete   | 2026-03-23 |
 | 9. Next.js Frontend Components & Libraries | 0/TBD | Not started | - |
 | 10. Kotlin Mobile Structure & Config | 0/TBD | Not started | - |
 | 11. Kotlin Mobile Features | 0/TBD | Not started | - |
