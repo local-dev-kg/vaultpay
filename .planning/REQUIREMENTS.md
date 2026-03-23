@@ -38,11 +38,11 @@
 - [x] **GO-10**: `internal/handlers/settings.go` — app settings (object-injection via reflection)
 - [x] **GO-11**: `internal/handlers/health.go` — health + debug (missing-authn, debug-endpoints, info-disclosure)
 - [x] **GO-12**: 14 additional handler files (search, reports, notifications, billing, cards, beneficiaries, kyc, compliance, referrals, promotions, logs, audit, support, analytics, proxy) each calling `SearchUsers()` with `c.Query("q")`
-- [ ] **GO-13**: `internal/shared/search.go` — `SearchUsers()` SQL injection sink, called from 25+ handlers (EC-06)
-- [ ] **GO-14**: `internal/middleware/auth_middleware.go` — JWT with `alg:none`, hardcoded secret, 30-day expiry
-- [ ] **GO-15**: `internal/middleware/chain.go` — `BuildChain(50)` recursive middleware (EC-08)
-- [ ] **GO-16**: `internal/middleware/logging.go` — sensitive data logging (email + password)
-- [ ] **GO-17**: `internal/middleware/rate_limit.go`, `cors.go` — present but ineffective
+- [x] **GO-13**: `internal/shared/search.go` — `SearchUsers()` SQL injection sink, called from 25+ handlers (EC-06)
+- [x] **GO-14**: `internal/middleware/auth_middleware.go` — JWT with `alg:none`, hardcoded secret, 30-day expiry
+- [x] **GO-15**: `internal/middleware/chain.go` — `BuildChain(50)` recursive middleware (EC-08)
+- [x] **GO-16**: `internal/middleware/logging.go` — sensitive data logging (email + password)
+- [x] **GO-17**: `internal/middleware/rate_limit.go`, `cors.go` — present but ineffective
 - [ ] **GO-18**: `internal/services/auth_service.go` — DES encryption, `rand.Intn(999999)` reset token
 - [ ] **GO-19**: `internal/services/user_service.go` — MD5 password hashing, XPath injection
 - [ ] **GO-20**: `internal/services/email_service.go` — template injection via string concat
@@ -214,11 +214,11 @@
 | GO-10 | Phase 4 | Complete |
 | GO-11 | Phase 4 | Complete |
 | GO-12 | Phase 4 | Complete |
-| GO-13 | Phase 5 | Pending |
-| GO-14 | Phase 5 | Pending |
-| GO-15 | Phase 5 | Pending |
-| GO-16 | Phase 5 | Pending |
-| GO-17 | Phase 5 | Pending |
+| GO-13 | Phase 5 | Complete |
+| GO-14 | Phase 5 | Complete |
+| GO-15 | Phase 5 | Complete |
+| GO-16 | Phase 5 | Complete |
+| GO-17 | Phase 5 | Complete |
 | GO-18 | Phase 5 | Pending |
 | GO-19 | Phase 5 | Pending |
 | GO-20 | Phase 5 | Pending |

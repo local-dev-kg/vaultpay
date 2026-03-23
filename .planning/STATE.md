@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: completed
-stopped_at: Completed 04-01-PLAN.md
-last_updated: "2026-03-22T23:45:15.481Z"
-last_activity: 2026-03-23 -- Completed 04-04-PLAN.md (7 fan-out handlers completing all 15 SearchUsers callers)
+status: in-progress
+stopped_at: Completed 05-01-PLAN.md
+last_updated: "2026-03-23T00:20:54Z"
+last_activity: 2026-03-23 -- Completed 05-01-PLAN.md (shared SearchUsers sink, recursive BuildChain, auth/logging/rate-limit/CORS middleware)
 progress:
   total_phases: 13
   completed_phases: 4
-  total_plans: 9
-  completed_plans: 9
-  percent: 89
+  total_plans: 11
+  completed_plans: 10
+  percent: 91
 ---
 
 # Project State
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-23)
 
 **Core value:** A realistic-looking fintech monorepo that exercises every SAST vulnerability category across 5 languages with zero in-code indication of intentional weakness.
-**Current focus:** Phase 4: Go Gateway Handlers (COMPLETE)
+**Current focus:** Phase 5: Go Gateway Middleware and Services
 
 ## Current Position
 
-Phase: 4 of 13 (Go Gateway Handlers) -- COMPLETE
-Plan: 4 of 4 in current phase (all plans complete)
-Status: Phase 04 complete, ready for Phase 05
-Last activity: 2026-03-23 -- Completed 04-04-PLAN.md (7 fan-out handlers completing all 15 SearchUsers callers)
+Phase: 5 of 13 (Go Gateway Middleware and Services)
+Plan: 1 of 2 in current phase
+Status: Plan 05-01 complete, ready for 05-02
+Last activity: 2026-03-23 -- Completed 05-01-PLAN.md (shared SearchUsers sink, recursive BuildChain, auth/logging/rate-limit/CORS middleware)
 
-Progress: [█████████░] 89%
+Progress: [█████████░] 91%
 
 ## Performance Metrics
 
@@ -56,6 +56,7 @@ Progress: [█████████░] 89%
 | Phase 04 P03 | 2 | 2 tasks | 8 files |
 | Phase 04 P04 | 2 | 2 tasks | 7 files |
 | Phase 04 P01 | 4 | 2 tasks | 4 files |
+| Phase 05 P01 | 3 | 2 tasks | 6 files |
 
 ## Accumulated Context
 
@@ -79,6 +80,8 @@ Recent decisions affecting current work:
 - [Phase 03-02]: Installed Go toolchain via Homebrew as prerequisite for module initialization
 - [Phase 04]: Used db.ExecuteRawQuery for SQL injection patterns in webhook registration
 - [Phase 04]: No vuln markers in handler files; neutral business comments only
+- [Phase 05-01]: Used fmt.Sprintf for SQL injection sink matching db.PostgresDB.Query pattern
+- [Phase 05-01]: JWT uses alg:none with empty signature segment and base64.RawURLEncoding
 
 ### Pending Todos
 
@@ -90,6 +93,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-22T23:44:36.212Z
-Stopped at: Completed 04-01-PLAN.md
+Last session: 2026-03-23T00:20:54Z
+Stopped at: Completed 05-01-PLAN.md
 Resume file: None
