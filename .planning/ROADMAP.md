@@ -164,10 +164,11 @@ Plans:
   2. Library modules exist: auth.ts (localStorage token, console.log creds), api.ts (token in URL query, internal paths), crypto.ts (custom XOR), utils.ts (Math.random nonce)
   3. src/middleware.ts performs client-side-only role check with no server enforcement
   4. public/sourcemaps/ directory exists with exposed source maps
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 09-01: TBD
+- [ ] 09-01-PLAN.md -- All 8 React components (XSS, innerHTML, DOMPurify bypass, CSS injection, missing SRI, postMessage, prototype pollution, transaction list)
+- [ ] 09-02-PLAN.md -- Library modules (auth, api, crypto, utils), middleware role check, exposed sourcemaps
 
 ### Phase 10: Kotlin Mobile Structure & Config
 **Goal**: The Android app is scaffolded with Gradle build files, AndroidManifest with insecure settings, XML configs, and app entry points
@@ -179,7 +180,7 @@ Plans:
   3. app/build.gradle.kts has isMinifyEnabled=false and isShrinkResources=false
   4. AndroidManifest.xml has debuggable=true, allowBackup=true, exported services/receivers, vaultpay:// scheme
   5. network_security_config.xml allows cleartext traffic, backup_rules.xml includes all SharedPrefs, VaultPayApp.kt and MainActivity.kt exist
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
 - [ ] 10-01: TBD
@@ -194,7 +195,7 @@ Plans:
   3. Network module exists: ApiClient.kt (no cert pinning, hardcoded admin URLs), TlsConfig.kt (TLSv1, trust-all), RetrofitFactory.kt
   4. Deeplink, services, and UI modules exist: DeepLinkHandler.kt (unvalidated transfer), UrlSchemeHandler.kt, PaymentService.kt, NotificationService.kt (exported), IpcService.kt (implicit intents), WebViewActivity.kt (JS enabled, file access, universal access), QrScanActivity.kt
   5. Utility modules exist: Logger.kt (Log.d with card numbers/CVVs), Constants.kt (hardcoded API_KEY, HMAC_SECRET, STRIPE_PUBLISHABLE)
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
 - [ ] 11-01: TBD
@@ -209,7 +210,7 @@ Plans:
   3. All 12 source files exist: crypto.cpp (srand/rand, MD5, hardcoded HMAC), xml_parser.cpp (XXE), yaml_parser.cpp (unsafe YAML::Load), validator.cpp (catastrophic regex), archiver.cpp (zip slip), http_client.cpp (SSRF), template_engine.cpp (template injection), command.cpp (popen injection), path_utils.cpp (path traversal), serializer.cpp (memcpy deser, proto-pollution), eval.cpp (system() eval injection)
   4. Test file and fixture exist: test_crypto.cpp and tests/fixtures/test_config.yaml with mock API key
   5. All source files start with the 1600+ char Apache 2.0 license header
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
 - [ ] 12-01: TBD
@@ -224,7 +225,7 @@ Plans:
   3. docker-compose.yml orchestrates gateway, payments, frontend, postgres, mongo, and redis services
   4. edge/empty-repo branch exists with config files only and zero source code (EC-04)
   5. edge/massive-repo branch exists with main content plus 600K LOC generated Go files and 5000+ npm dependencies (EC-05, EC-10)
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
 - [ ] 13-01: TBD
@@ -244,7 +245,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 6. C# Payments Structure & Controllers | 2/2 | Complete   | 2026-03-23 |
 | 7. C# Payments Services, Data & Helpers | 3/3 | Complete   | 2026-03-23 |
 | 8. Next.js Frontend Structure & Pages | 2/2 | Complete   | 2026-03-23 |
-| 9. Next.js Frontend Components & Libraries | 0/TBD | Not started | - |
+| 9. Next.js Frontend Components & Libraries | 0/2 | Not started | - |
 | 10. Kotlin Mobile Structure & Config | 0/TBD | Not started | - |
 | 11. Kotlin Mobile Features | 0/TBD | Not started | - |
 | 12. C++ Shared Library | 0/TBD | Not started | - |
