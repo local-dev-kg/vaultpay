@@ -118,6 +118,8 @@ Recent decisions affecting current work:
 - [Phase 11]: IpcService broadcasts on two implicit actions (TRANSACTION_UPDATE and BALANCE_SYNC) for broader SAST coverage
 - [Phase 11]: WebView PaymentBridge inner class exposes auth token, user ID, and payment processing to JavaScript
 - [Phase 11]: Named crypto key manager KeyManager to avoid collision with javax.crypto.KeyGenerator
+- [Phase 11-03]: Used object singletons for ApiClient, TlsConfig, and RetrofitFactory matching Android patterns
+- [Phase 11-03]: DeepLinkHandler uses class with Context constructor for broadcast capability
 
 ### Pending Todos
 
