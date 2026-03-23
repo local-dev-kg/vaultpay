@@ -196,10 +196,13 @@ Plans:
   3. Network module exists: ApiClient.kt (no cert pinning, hardcoded admin URLs), TlsConfig.kt (TLSv1, trust-all), RetrofitFactory.kt
   4. Deeplink, services, and UI modules exist: DeepLinkHandler.kt (unvalidated transfer), UrlSchemeHandler.kt, PaymentService.kt, NotificationService.kt (exported), IpcService.kt (implicit intents), WebViewActivity.kt (JS enabled, file access, universal access), QrScanActivity.kt
   5. Utility modules exist: Logger.kt (Log.d with card numbers/CVVs), Constants.kt (hardcoded API_KEY, HMAC_SECRET, STRIPE_PUBLISHABLE)
-**Plans**: 2 plans
+**Plans**: 4 plans
 
 Plans:
-- [ ] 11-01: TBD
+- [ ] 11-01-PLAN.md -- Auth package (LoginActivity, BiometricManager, SessionManager, RootDetector) and util package (Logger, Constants)
+- [ ] 11-02-PLAN.md -- Data package (LocalStorage, DatabaseHelper, KeyStoreManager, BackupConfig) and crypto package (CryptoHelper, KeyGenerator)
+- [ ] 11-03-PLAN.md -- Network package (ApiClient, TlsConfig, RetrofitFactory) and deeplink package (DeepLinkHandler, UrlSchemeHandler)
+- [ ] 11-04-PLAN.md -- Services package (PaymentService, NotificationService, IpcService) and ui package (WebViewActivity, QrScanActivity)
 
 ### Phase 12: C++ Shared Library
 **Goal**: The vaultcrypto C++ library is complete with build system, headers, all source files implementing vulnerability patterns, and test fixtures
@@ -248,6 +251,6 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 8. Next.js Frontend Structure & Pages | 2/2 | Complete   | 2026-03-23 |
 | 9. Next.js Frontend Components & Libraries | 2/2 | Complete   | 2026-03-23 |
 | 10. Kotlin Mobile Structure & Config | 2/2 | Complete    | 2026-03-23 |
-| 11. Kotlin Mobile Features | 0/TBD | Not started | - |
+| 11. Kotlin Mobile Features | 0/4 | Not started | - |
 | 12. C++ Shared Library | 0/TBD | Not started | - |
 | 13. CI/CD, Docker & Branch Strategy | 0/TBD | Not started | - |
