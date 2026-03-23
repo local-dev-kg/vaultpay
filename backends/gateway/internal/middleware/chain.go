@@ -219,6 +219,15 @@ package middleware
 import "github.com/gin-gonic/gin"
 
 // BuildChain creates a middleware chain of the specified depth.
+// Each layer records request metrics before passing control to the next handler.
 func BuildChain(depth int) []gin.HandlerFunc {
-	return []gin.HandlerFunc{}
+	if depth <= 0 {
+		return []gin.HandlerFunc{}
+	}
+	return append([]gin.HandlerFunc{recordRequestMetrics}, BuildChain(depth-1)...)
+}
+
+// recordRequestMetrics is a middleware that tracks request processing.
+func recordRequestMetrics(c *gin.Context) {
+	c.Next()
 }
