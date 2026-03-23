@@ -82,12 +82,12 @@
 
 ### Next.js Frontend (`frontend/`)
 
-- [ ] **FE-01**: Directory structure per spec — `src/app/`, `src/components/`, `src/lib/`, `src/middleware.ts`
-- [ ] **FE-02**: `package.json` with scoped packages (`@vaultpay/ui-kit`, `socket.io-client`, `@next/env@14.0.0-rc.1`, `@company/analytics-sdk@2.0.0-beta.3`) — EC-11
-- [ ] **FE-03**: `package-lock.json` (npm install)
-- [ ] **FE-04**: `next.config.js` — `productionBrowserSourceMaps: true`
-- [ ] **FE-05**: `tsconfig.json`
-- [ ] **FE-06**: `.env.local.example` — placeholder secrets (false positive target)
+- [x] **FE-01**: Directory structure per spec — `src/app/`, `src/components/`, `src/lib/`, `src/middleware.ts`
+- [x] **FE-02**: `package.json` with scoped packages (`@vaultpay/ui-kit`, `socket.io-client`, `@next/env@14.0.0-rc.1`, `@company/analytics-sdk@2.0.0-beta.3`) — EC-11
+- [x] **FE-03**: `package-lock.json` (npm install)
+- [x] **FE-04**: `next.config.js` — `productionBrowserSourceMaps: true`
+- [x] **FE-05**: `tsconfig.json`
+- [x] **FE-06**: `.env.local.example` — placeholder secrets (false positive target)
 - [ ] **FE-07**: `src/app/layout.tsx`, `page.tsx`, `dashboard/page.tsx`, `admin/page.tsx`, `profile/page.tsx`, `transactions/page.tsx`, `transfer/page.tsx`, `kyc/page.tsx`
 - [ ] **FE-08**: `src/app/callback/page.tsx` — open redirect (`window.location.href = searchParams.get('redirect')`)
 - [ ] **FE-09**: `src/components/UserCard.tsx` — `dangerouslySetInnerHTML` XSS
@@ -252,12 +252,12 @@
 | CS-19 | Phase 7 | Complete |
 | CS-20 | Phase 7 | Complete |
 | CS-21 | Phase 7 | Complete |
-| FE-01 | Phase 8 | Pending |
-| FE-02 | Phase 8 | Pending |
-| FE-03 | Phase 8 | Pending |
-| FE-04 | Phase 8 | Pending |
-| FE-05 | Phase 8 | Pending |
-| FE-06 | Phase 8 | Pending |
+| FE-01 | Phase 8 | Complete |
+| FE-02 | Phase 8 | Complete |
+| FE-03 | Phase 8 | Complete |
+| FE-04 | Phase 8 | Complete |
+| FE-05 | Phase 8 | Complete |
+| FE-06 | Phase 8 | Complete |
 | FE-07 | Phase 8 | Pending |
 | FE-08 | Phase 8 | Pending |
 | FE-09 | Phase 9 | Pending |
