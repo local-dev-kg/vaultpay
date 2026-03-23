@@ -128,11 +128,11 @@
 - [ ] **MOB-19**: `crypto/KeyGenerator.kt` — hardcoded `"VaultPayEncKey123"` AES key
 - [ ] **MOB-20**: `deeplink/DeepLinkHandler.kt` — `vaultpay://transfer` no validation or confirmation
 - [ ] **MOB-21**: `deeplink/UrlSchemeHandler.kt` — URL scheme handler
-- [ ] **MOB-22**: `services/PaymentService.kt` — payment logic
-- [ ] **MOB-23**: `services/NotificationService.kt` — exported service
-- [ ] **MOB-24**: `services/IpcService.kt` — implicit intents, unrestricted BroadcastReceiver
-- [ ] **MOB-25**: `ui/WebViewActivity.kt` — JS enabled, file access, universal access, JS bridge, user-controlled URL
-- [ ] **MOB-26**: `ui/QrScanActivity.kt` — QR code scanner
+- [x] **MOB-22**: `services/PaymentService.kt` — payment logic
+- [x] **MOB-23**: `services/NotificationService.kt` — exported service
+- [x] **MOB-24**: `services/IpcService.kt` — implicit intents, unrestricted BroadcastReceiver
+- [x] **MOB-25**: `ui/WebViewActivity.kt` — JS enabled, file access, universal access, JS bridge, user-controlled URL
+- [x] **MOB-26**: `ui/QrScanActivity.kt` — QR code scanner
 - [ ] **MOB-27**: `util/Logger.kt` — `Log.d` with card numbers and CVVs
 - [ ] **MOB-28**: `util/Constants.kt` — hardcoded `API_KEY`, `HMAC_SECRET`, `STRIPE_PUBLISHABLE`
 - [x] **MOB-29**: `VaultPayApp.kt`, `MainActivity.kt` — app entry points
@@ -295,11 +295,11 @@
 | MOB-19 | Phase 11 | Pending |
 | MOB-20 | Phase 11 | Pending |
 | MOB-21 | Phase 11 | Pending |
-| MOB-22 | Phase 11 | Pending |
-| MOB-23 | Phase 11 | Pending |
-| MOB-24 | Phase 11 | Pending |
-| MOB-25 | Phase 11 | Pending |
-| MOB-26 | Phase 11 | Pending |
+| MOB-22 | Phase 11 | Complete |
+| MOB-23 | Phase 11 | Complete |
+| MOB-24 | Phase 11 | Complete |
+| MOB-25 | Phase 11 | Complete |
+| MOB-26 | Phase 11 | Complete |
 | MOB-27 | Phase 11 | Pending |
 | MOB-28 | Phase 11 | Pending |
 | MOB-29 | Phase 10 | Complete |
