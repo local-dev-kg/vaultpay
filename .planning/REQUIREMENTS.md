@@ -148,12 +148,12 @@
 - [x] **CPP-07**: `src/validator.cpp` — catastrophic regex backtracking (`^([a-zA-Z0-9]+)+@...`)
 - [x] **CPP-08**: `src/archiver.cpp` — zip slip (`destDir + "/" + entry.name` without `../` check)
 - [x] **CPP-09**: `src/http_client.cpp` — SSRF via `CURLOPT_URL` with `FOLLOWLOCATION`
-- [ ] **CPP-10**: `src/template_engine.cpp` — template injection with expression evaluation
-- [ ] **CPP-11**: `src/command.cpp` — `popen("process_file " + userInput)` command injection
-- [ ] **CPP-12**: `src/path_utils.cpp` — path traversal (`basePath + "/" + filename`)
-- [ ] **CPP-13**: `src/serializer.cpp` — `memcpy` deserialization, proto-pollution in JSON merge
-- [ ] **CPP-14**: `src/eval.cpp` — `system("echo $(( " + expression + " ))")` eval injection
-- [ ] **CPP-15**: `tests/test_crypto.cpp`, `tests/fixtures/test_config.yaml` — mock API key in fixture
+- [x] **CPP-10**: `src/template_engine.cpp` — template injection with expression evaluation
+- [x] **CPP-11**: `src/command.cpp` — `popen("process_file " + userInput)` command injection
+- [x] **CPP-12**: `src/path_utils.cpp` — path traversal (`basePath + "/" + filename`)
+- [x] **CPP-13**: `src/serializer.cpp` — `memcpy` deserialization, proto-pollution in JSON merge
+- [x] **CPP-14**: `src/eval.cpp` — `system("echo $(( " + expression + " ))")` eval injection
+- [x] **CPP-15**: `tests/test_crypto.cpp`, `tests/fixtures/test_config.yaml` — mock API key in fixture
 
 ### CI/CD & Docker
 
@@ -312,12 +312,12 @@
 | CPP-07 | Phase 12 | Complete |
 | CPP-08 | Phase 12 | Complete |
 | CPP-09 | Phase 12 | Complete |
-| CPP-10 | Phase 12 | Pending |
-| CPP-11 | Phase 12 | Pending |
-| CPP-12 | Phase 12 | Pending |
-| CPP-13 | Phase 12 | Pending |
-| CPP-14 | Phase 12 | Pending |
-| CPP-15 | Phase 12 | Pending |
+| CPP-10 | Phase 12 | Complete |
+| CPP-11 | Phase 12 | Complete |
+| CPP-12 | Phase 12 | Complete |
+| CPP-13 | Phase 12 | Complete |
+| CPP-14 | Phase 12 | Complete |
+| CPP-15 | Phase 12 | Complete |
 | CI-01 | Phase 13 | Pending |
 | CI-02 | Phase 13 | Pending |
 | CI-03 | Phase 13 | Pending |
