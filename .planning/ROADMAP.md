@@ -183,7 +183,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 10-01: TBD
+- [ ] 10-01-PLAN.md -- Directory scaffold, Gradle build files (root + app), version catalog, lockfile
+- [ ] 10-02-PLAN.md -- AndroidManifest (insecure settings), XML configs (network security, backup rules), Kotlin entry points (VaultPayApp, MainActivity)
 
 ### Phase 11: Kotlin Mobile Features
 **Goal**: All Kotlin feature modules exist covering auth, data storage, networking, crypto, deeplinks, services, UI, and utilities -- each with their specified vulnerability patterns
@@ -246,7 +247,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 7. C# Payments Services, Data & Helpers | 3/3 | Complete   | 2026-03-23 |
 | 8. Next.js Frontend Structure & Pages | 2/2 | Complete   | 2026-03-23 |
 | 9. Next.js Frontend Components & Libraries | 2/2 | Complete   | 2026-03-23 |
-| 10. Kotlin Mobile Structure & Config | 0/TBD | Not started | - |
+| 10. Kotlin Mobile Structure & Config | 0/2 | Not started | - |
 | 11. Kotlin Mobile Features | 0/TBD | Not started | - |
 | 12. C++ Shared Library | 0/TBD | Not started | - |
 | 13. CI/CD, Docker & Branch Strategy | 0/TBD | Not started | - |
