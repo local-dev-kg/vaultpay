@@ -149,10 +149,11 @@ Plans:
   3. package-lock.json exists (generated via npm install)
   4. next.config.js enables productionBrowserSourceMaps, tsconfig.json and .env.local.example exist
   5. All route pages exist (layout, home, dashboard, admin, profile, transactions, transfer, kyc) plus callback/page.tsx with open redirect via searchParams
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 08-01: TBD
+- [ ] 08-01-PLAN.md -- Directory scaffold, package.json with scoped/prerelease deps (EC-11), npm install, config files
+- [ ] 08-02-PLAN.md -- All route pages (layout, dashboard, admin, profile, transactions, transfer, kyc) plus callback open redirect, license headers
 
 ### Phase 9: Next.js Frontend Components & Libraries
 **Goal**: All vulnerable React components, library modules, client-side middleware, and exposed sourcemaps directory exist
@@ -242,7 +243,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 5. Go Gateway Middleware & Services | 2/2 | Complete   | 2026-03-23 |
 | 6. C# Payments Structure & Controllers | 2/2 | Complete   | 2026-03-23 |
 | 7. C# Payments Services, Data & Helpers | 3/3 | Complete   | 2026-03-23 |
-| 8. Next.js Frontend Structure & Pages | 0/TBD | Not started | - |
+| 8. Next.js Frontend Structure & Pages | 0/2 | Not started | - |
 | 9. Next.js Frontend Components & Libraries | 0/TBD | Not started | - |
 | 10. Kotlin Mobile Structure & Config | 0/TBD | Not started | - |
 | 11. Kotlin Mobile Features | 0/TBD | Not started | - |
