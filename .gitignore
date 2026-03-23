@@ -1,5 +1,7 @@
 # Project-specific
 VULNERABILITIES.md
+.planning/
+run_gsd.sh
 
 # Node / TypeScript
 node_modules/
