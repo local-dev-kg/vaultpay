@@ -133,10 +133,11 @@ Plans:
   3. ActionRouter.cs contains a 15K-case switch statement with case action_07777 routing to SQL injection (EC-07)
   4. Middleware exists: ErrorHandlerMiddleware.cs (unconditional dev exception page), LoggingMiddleware.cs (logs CC numbers and CVVs)
   5. Helpers exist: XmlParser.cs (XXE via DtdProcessing.Parse), TokenGenerator.cs (Random().Next() OTP, hardcoded Stripe key)
-**Plans**: TBD
+**Plans**: 3 plans
 
-Plans:
-- [ ] 07-01: TBD
+- [ ] 07-01-PLAN.md -- Data layer (AppDbContext, RawQueries) and ActionRouter.cs generation (15K cases)
+- [ ] 07-02-PLAN.md -- Service files: PaymentService, TransferService (TOCTOU), InvoiceService (Razor), CryptoService (DES/MD5), SerializationService (BinaryFormatter)
+- [ ] 07-03-PLAN.md -- Middleware (ErrorHandler, Logging) and Helpers (XmlParser XXE, TokenGenerator weak RNG)
 
 ### Phase 8: Next.js Frontend Structure & Pages
 **Goal**: The Next.js app is scaffolded with package.json containing scoped/prerelease dependencies, configuration files, and all route page components including the open-redirect callback
@@ -240,7 +241,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 4. Go Gateway Handlers | 4/4 | Complete    | 2026-03-22 |
 | 5. Go Gateway Middleware & Services | 2/2 | Complete   | 2026-03-23 |
 | 6. C# Payments Structure & Controllers | 2/2 | Complete   | 2026-03-23 |
-| 7. C# Payments Services, Data & Helpers | 0/TBD | Not started | - |
+| 7. C# Payments Services, Data & Helpers | 0/3 | Not started | - |
 | 8. Next.js Frontend Structure & Pages | 0/TBD | Not started | - |
 | 9. Next.js Frontend Components & Libraries | 0/TBD | Not started | - |
 | 10. Kotlin Mobile Structure & Config | 0/TBD | Not started | - |
