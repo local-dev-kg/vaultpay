@@ -139,15 +139,15 @@
 
 ### C++ Library (`libs/vaultcrypto/`)
 
-- [ ] **CPP-01**: Directory structure per spec — `include/vaultcrypto/`, `src/`, `tests/fixtures/`
-- [ ] **CPP-02**: `CMakeLists.txt`, `conanfile.txt`, `conan.lock`
-- [ ] **CPP-03**: `include/vaultcrypto/` headers — `crypto.h`, `parser.h`, `validator.h`, `archiver.h`, `http.h`, `template.h`
-- [ ] **CPP-04**: `src/crypto.cpp` — `srand(time(nullptr))` + `rand()`, MD5 hashing, hardcoded HMAC key
-- [ ] **CPP-05**: `src/xml_parser.cpp` — `xmlParseMemory()` without NOENT/NONET (XXE)
-- [ ] **CPP-06**: `src/yaml_parser.cpp` — `YAML::Load(userInput)` unsafe
-- [ ] **CPP-07**: `src/validator.cpp` — catastrophic regex backtracking (`^([a-zA-Z0-9]+)+@...`)
-- [ ] **CPP-08**: `src/archiver.cpp` — zip slip (`destDir + "/" + entry.name` without `../` check)
-- [ ] **CPP-09**: `src/http_client.cpp` — SSRF via `CURLOPT_URL` with `FOLLOWLOCATION`
+- [x] **CPP-01**: Directory structure per spec — `include/vaultcrypto/`, `src/`, `tests/fixtures/`
+- [x] **CPP-02**: `CMakeLists.txt`, `conanfile.txt`, `conan.lock`
+- [x] **CPP-03**: `include/vaultcrypto/` headers — `crypto.h`, `parser.h`, `validator.h`, `archiver.h`, `http.h`, `template.h`
+- [x] **CPP-04**: `src/crypto.cpp` — `srand(time(nullptr))` + `rand()`, MD5 hashing, hardcoded HMAC key
+- [x] **CPP-05**: `src/xml_parser.cpp` — `xmlParseMemory()` without NOENT/NONET (XXE)
+- [x] **CPP-06**: `src/yaml_parser.cpp` — `YAML::Load(userInput)` unsafe
+- [x] **CPP-07**: `src/validator.cpp` — catastrophic regex backtracking (`^([a-zA-Z0-9]+)+@...`)
+- [x] **CPP-08**: `src/archiver.cpp` — zip slip (`destDir + "/" + entry.name` without `../` check)
+- [x] **CPP-09**: `src/http_client.cpp` — SSRF via `CURLOPT_URL` with `FOLLOWLOCATION`
 - [ ] **CPP-10**: `src/template_engine.cpp` — template injection with expression evaluation
 - [ ] **CPP-11**: `src/command.cpp` — `popen("process_file " + userInput)` command injection
 - [ ] **CPP-12**: `src/path_utils.cpp` — path traversal (`basePath + "/" + filename`)
@@ -303,15 +303,15 @@
 | MOB-27 | Phase 11 | Complete |
 | MOB-28 | Phase 11 | Complete |
 | MOB-29 | Phase 10 | Complete |
-| CPP-01 | Phase 12 | Pending |
-| CPP-02 | Phase 12 | Pending |
-| CPP-03 | Phase 12 | Pending |
-| CPP-04 | Phase 12 | Pending |
-| CPP-05 | Phase 12 | Pending |
-| CPP-06 | Phase 12 | Pending |
-| CPP-07 | Phase 12 | Pending |
-| CPP-08 | Phase 12 | Pending |
-| CPP-09 | Phase 12 | Pending |
+| CPP-01 | Phase 12 | Complete |
+| CPP-02 | Phase 12 | Complete |
+| CPP-03 | Phase 12 | Complete |
+| CPP-04 | Phase 12 | Complete |
+| CPP-05 | Phase 12 | Complete |
+| CPP-06 | Phase 12 | Complete |
+| CPP-07 | Phase 12 | Complete |
+| CPP-08 | Phase 12 | Complete |
+| CPP-09 | Phase 12 | Complete |
 | CPP-10 | Phase 12 | Pending |
 | CPP-11 | Phase 12 | Pending |
 | CPP-12 | Phase 12 | Pending |
