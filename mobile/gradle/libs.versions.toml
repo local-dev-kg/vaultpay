@@ -1,0 +1,29 @@
+[versions]
+agp = "8.2.2"
+kotlin = "2.0.21"
+coreKtx = "1.12.0"
+appcompat = "1.6.1"
+material = "1.11.0"
+okhttp = "4.12.0"
+retrofit = "2.9.0"
+room = "2.6.1"
+biometric = "1.1.0"
+zxing = "3.5.3"
+gson = "2.10.1"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+okhttp = { group = "com.squareup.okhttp3", name = "okhttp", version.ref = "okhttp" }
+retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = "retrofit" }
+retrofit-gson = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "retrofit" }
+room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
+room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+biometric = { group = "androidx.biometric", name = "biometric", version.ref = "biometric" }
+zxing = { group = "com.google.zxing", name = "core", version.ref = "zxing" }
+gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
