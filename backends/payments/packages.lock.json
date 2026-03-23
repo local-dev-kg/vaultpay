@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net8.0": {
+      "Dapper": {
+        "type": "Direct",
+        "requested": "[2.1.28, )",
+        "resolved": "2.1.28",
+        "contentHash": "R5MPx7L4qEOT2mPxnVdKxEOgPp8aN4TnXfI3Q2Y+mNkl5bVzGDyXOafLJkDGKBCm0E3M5BJFL4mxVk3r1cUyQ=="
+      },
+      "Microsoft.EntityFrameworkCore": {
+        "type": "Direct",
+        "requested": "[8.0.0, )",
+        "resolved": "8.0.0",
+        "contentHash": "qSHluz3j6ko0cGFrN+CJdHj/vsm1OMhWxtAHkqJLdRP0FRKDBSKoKfE1GTRnFSegk1o+Tgl5OFqKqmGJQb2Kw=="
+      },
+      "Microsoft.EntityFrameworkCore.Design": {
+        "type": "Direct",
+        "requested": "[8.0.0, )",
+        "resolved": "8.0.0",
+        "contentHash": "Lp+e2F/ruQxSh2MiIKLYbiC0FE1aN3rGqvDSrknW+G7kQC3T3WbMJjnBECNnyGbHPN+KLszq4Hi3X0y3M5+pA=="
+      },
+      "Newtonsoft.Json": {
+        "type": "Direct",
+        "requested": "[13.0.3, )",
+        "resolved": "13.0.3",
+        "contentHash": "HrC5BXHt/6INQxnj2TVDJMz7IJCH7M9KBCnRR4GEkqJoWK3o2p1pG8YxeRHksLM/VjRIOkXD4sBdvCKfBMOIg=="
+      },
+      "Npgsql.EntityFrameworkCore.PostgreSQL": {
+        "type": "Direct",
+        "requested": "[8.0.0, )",
+        "resolved": "8.0.0",
+        "contentHash": "VTsGh+8NNQF9nL+DWPDCk2N1lR8NRMFcTxHmJfeIaU1M8BXHK2gQJiNNWoXOp8E0dR2LYEM0xLFraJfKgkQlg=="
+      },
+      "Swashbuckle.AspNetCore": {
+        "type": "Direct",
+        "requested": "[6.5.0, )",
+        "resolved": "6.5.0",
+        "contentHash": "FK05XokgjgwlCI6wCTjfMKEEBRJcgr8TRQYu4v5XzCxUiojkRDmjInRjngxh4OBc6rgSJ8FDhL2z7BjWPFRrig=="
+      },
+      "Microsoft.Extensions.DependencyInjection": {
+        "type": "Transitive",
+        "resolved": "8.0.0",
+        "contentHash": "V8S3bsm50ig6JSyrbcJJ8bW2b9QLGouz+G1miK3UTaOWmMtFwNNpzBfDlUfSIcH+pKJ6PYqWgLiaSxN9R+4uA=="
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions": {
+        "type": "Transitive",
+        "resolved": "8.0.0",
+        "contentHash": "cjWRLkJXK0rs4zofsK4bSdg+jhDLTaxrkXu4z3D9MYmfNvETt0k1FZeIyHqX94+8og1LA1DnW2G3oFi15hCIA=="
+      },
+      "Microsoft.Extensions.Logging": {
+        "type": "Transitive",
+        "resolved": "8.0.0",
+        "contentHash": "tvRkov9tAJ3xP51LCkMyr6ao5iBSVFEFSmZmCwEQ1dEaPxiU3zG0m5xAW5c5WBFJqXB0vCB+vLcAS8mK7TpzQ=="
+      },
+      "Npgsql": {
+        "type": "Transitive",
+        "resolved": "8.0.0",
+        "contentHash": "RpziBhV+T0IgJMnVj3mq/uLP8k4FnVNg5d7R/bKIpAi2hREXE7GOXnIvKbIxYPHNLPnMUGr0ubqzC7INuQC3A=="
+      },
+      "Microsoft.OpenApi": {
+        "type": "Transitive",
+        "resolved": "1.6.11",
+        "contentHash": "BEJEGMfU+jME2MnAS3S5hpQDb7UJ2rvm4R5GrBGIYGvKNKMG3aDBhNOM6YJFE+M9IEA3r0igB3VWdwuKeDsCA=="
+      }
+    }
+  }
+}
