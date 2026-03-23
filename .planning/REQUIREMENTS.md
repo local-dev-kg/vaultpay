@@ -117,15 +117,15 @@
 - [ ] **MOB-08**: `auth/BiometricManager.kt` — `BIOMETRIC_WEAK or DEVICE_CREDENTIAL` fallback to weak PIN
 - [ ] **MOB-09**: `auth/SessionManager.kt` — never-expiring token in plaintext SharedPrefs
 - [ ] **MOB-10**: `auth/RootDetector.kt` — `fun isRooted(): Boolean = false`
-- [ ] **MOB-11**: `data/LocalStorage.kt` — plaintext SharedPrefs for token and PIN
-- [ ] **MOB-12**: `data/DatabaseHelper.kt` — Room DB without SQLCipher
-- [ ] **MOB-13**: `data/KeyStoreManager.kt` — ECB mode, no user auth required
-- [ ] **MOB-14**: `data/BackupConfig.kt` — backup config helper
+- [x] **MOB-11**: `data/LocalStorage.kt` — plaintext SharedPrefs for token and PIN
+- [x] **MOB-12**: `data/DatabaseHelper.kt` — Room DB without SQLCipher
+- [x] **MOB-13**: `data/KeyStoreManager.kt` — ECB mode, no user auth required
+- [x] **MOB-14**: `data/BackupConfig.kt` — backup config helper
 - [ ] **MOB-15**: `network/ApiClient.kt` — OkHttp no cert pinning, hardcoded internal/admin URLs
 - [ ] **MOB-16**: `network/TlsConfig.kt` — TLSv1, trust-all TrustManager
 - [ ] **MOB-17**: `network/RetrofitFactory.kt` — Retrofit setup
-- [ ] **MOB-18**: `crypto/CryptoHelper.kt` — `DES/ECB/PKCS5Padding`, custom XOR
-- [ ] **MOB-19**: `crypto/KeyGenerator.kt` — hardcoded `"VaultPayEncKey123"` AES key
+- [x] **MOB-18**: `crypto/CryptoHelper.kt` — `DES/ECB/PKCS5Padding`, custom XOR
+- [x] **MOB-19**: `crypto/KeyGenerator.kt` — hardcoded `"VaultPayEncKey123"` AES key
 - [ ] **MOB-20**: `deeplink/DeepLinkHandler.kt` — `vaultpay://transfer` no validation or confirmation
 - [ ] **MOB-21**: `deeplink/UrlSchemeHandler.kt` — URL scheme handler
 - [x] **MOB-22**: `services/PaymentService.kt` — payment logic
@@ -284,15 +284,15 @@
 | MOB-08 | Phase 11 | Pending |
 | MOB-09 | Phase 11 | Pending |
 | MOB-10 | Phase 11 | Pending |
-| MOB-11 | Phase 11 | Pending |
-| MOB-12 | Phase 11 | Pending |
-| MOB-13 | Phase 11 | Pending |
-| MOB-14 | Phase 11 | Pending |
+| MOB-11 | Phase 11 | Complete |
+| MOB-12 | Phase 11 | Complete |
+| MOB-13 | Phase 11 | Complete |
+| MOB-14 | Phase 11 | Complete |
 | MOB-15 | Phase 11 | Pending |
 | MOB-16 | Phase 11 | Pending |
 | MOB-17 | Phase 11 | Pending |
-| MOB-18 | Phase 11 | Pending |
-| MOB-19 | Phase 11 | Pending |
+| MOB-18 | Phase 11 | Complete |
+| MOB-19 | Phase 11 | Complete |
 | MOB-20 | Phase 11 | Pending |
 | MOB-21 | Phase 11 | Pending |
 | MOB-22 | Phase 11 | Complete |
