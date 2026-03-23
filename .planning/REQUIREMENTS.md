@@ -165,8 +165,8 @@
 ### Branch Strategy
 
 - [x] **BRANCH-01**: `main` branch — full app with all vulns and EC-01,02,03,06,07,08,09,11,12,13,14,15
-- [ ] **BRANCH-02**: `edge/empty-repo` branch — config files only, zero source (EC-04)
-- [ ] **BRANCH-03**: `edge/massive-repo` branch — main + 600K LOC generated Go + 5000+ npm deps (EC-05, EC-10)
+- [x] **BRANCH-02**: `edge/empty-repo` branch — config files only, zero source (EC-04)
+- [x] **BRANCH-03**: `edge/massive-repo` branch — main + 600K LOC generated Go + 5000+ npm deps (EC-05, EC-10)
 
 ---
 
@@ -323,8 +323,8 @@
 | CI-03 | Phase 13 | Complete |
 | CI-04 | Phase 13 | Complete |
 | BRANCH-01 | Phase 13 | Complete |
-| BRANCH-02 | Phase 13 | Pending |
-| BRANCH-03 | Phase 13 | Pending |
+| BRANCH-02 | Phase 13 | Complete |
+| BRANCH-03 | Phase 13 | Complete |
 
 **Coverage:**
 - v1 requirements: 134 total
