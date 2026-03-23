@@ -2,6 +2,7 @@
 VULNERABILITIES.md
 .planning/
 run_gsd.sh
+.github/workflows/
 
 # Node / TypeScript
 node_modules/
