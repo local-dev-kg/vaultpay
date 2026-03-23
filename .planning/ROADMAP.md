@@ -117,10 +117,11 @@ Plans:
   3. Program.cs uses ASP.NET Core 8 setup with UseDeveloperExceptionPage() and env var connection string
   4. All 5 controllers exist: PaymentsController (mass-assignment), TransactionsController (BOLA), InvoicesController (command-injection/path-traversal), BalanceController, AdminController (BFLA with wrong Authorize attribute)
   5. appsettings.json contains hardcoded DB connection string
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 06-01: TBD
+- [ ] 06-01-PLAN.md -- Directory scaffold, project files (csproj/sln/NuGet), Program.cs, appsettings.json
+- [ ] 06-02-PLAN.md -- All 5 controllers: Payments (mass-assignment), Transactions (BOLA), Invoices (cmd-injection/path-traversal), Balance, Admin (BFLA/object-injection)
 
 ### Phase 7: C# Payments Services, Data & Helpers
 **Goal**: All C# service classes, data access layer, the 15K-case ActionRouter, middleware, and helper classes exist with their specified vulnerability patterns
@@ -238,7 +239,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 3. Go Gateway Structure | 2/2 | Complete    | 2026-03-22 |
 | 4. Go Gateway Handlers | 4/4 | Complete    | 2026-03-22 |
 | 5. Go Gateway Middleware & Services | 2/2 | Complete   | 2026-03-23 |
-| 6. C# Payments Structure & Controllers | 0/TBD | Not started | - |
+| 6. C# Payments Structure & Controllers | 0/2 | Not started | - |
 | 7. C# Payments Services, Data & Helpers | 0/TBD | Not started | - |
 | 8. Next.js Frontend Structure & Pages | 0/TBD | Not started | - |
 | 9. Next.js Frontend Components & Libraries | 0/TBD | Not started | - |
