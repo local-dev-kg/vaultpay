@@ -233,7 +233,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 13-01: TBD
+- [ ] 13-01-PLAN.md -- CI workflow, Go Dockerfile, C# Dockerfile, docker-compose verification
+- [ ] 13-02-PLAN.md -- edge/empty-repo branch (config only) and edge/massive-repo branch (600K LOC + 5000+ npm deps)
 
 ## Progress
 
@@ -253,5 +254,5 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 9. Next.js Frontend Components & Libraries | 2/2 | Complete   | 2026-03-23 |
 | 10. Kotlin Mobile Structure & Config | 2/2 | Complete    | 2026-03-23 |
 | 11. Kotlin Mobile Features | 4/4 | Complete    | 2026-03-23 |
-| 12. C++ Shared Library | 2/2 | Complete   | 2026-03-23 |
-| 13. CI/CD, Docker & Branch Strategy | 0/TBD | Not started | - |
+| 12. C++ Shared Library | 2/2 | Complete    | 2026-03-23 |
+| 13. CI/CD, Docker & Branch Strategy | 0/2 | Not started | - |
