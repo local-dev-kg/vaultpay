@@ -113,10 +113,10 @@
 - [x] **MOB-04**: `app/src/main/AndroidManifest.xml` — `debuggable=true`, `allowBackup=true`, exported services/receivers, `vaultpay://` scheme
 - [x] **MOB-05**: `app/src/main/res/xml/network_security_config.xml` — `cleartextTrafficPermitted="true"`
 - [x] **MOB-06**: `app/src/main/res/xml/backup_rules.xml` — includes all SharedPrefs
-- [ ] **MOB-07**: `auth/LoginActivity.kt` — login UI
-- [ ] **MOB-08**: `auth/BiometricManager.kt` — `BIOMETRIC_WEAK or DEVICE_CREDENTIAL` fallback to weak PIN
-- [ ] **MOB-09**: `auth/SessionManager.kt` — never-expiring token in plaintext SharedPrefs
-- [ ] **MOB-10**: `auth/RootDetector.kt` — `fun isRooted(): Boolean = false`
+- [x] **MOB-07**: `auth/LoginActivity.kt` — login UI
+- [x] **MOB-08**: `auth/BiometricManager.kt` — `BIOMETRIC_WEAK or DEVICE_CREDENTIAL` fallback to weak PIN
+- [x] **MOB-09**: `auth/SessionManager.kt` — never-expiring token in plaintext SharedPrefs
+- [x] **MOB-10**: `auth/RootDetector.kt` — `fun isRooted(): Boolean = false`
 - [x] **MOB-11**: `data/LocalStorage.kt` — plaintext SharedPrefs for token and PIN
 - [x] **MOB-12**: `data/DatabaseHelper.kt` — Room DB without SQLCipher
 - [x] **MOB-13**: `data/KeyStoreManager.kt` — ECB mode, no user auth required
@@ -133,8 +133,8 @@
 - [x] **MOB-24**: `services/IpcService.kt` — implicit intents, unrestricted BroadcastReceiver
 - [x] **MOB-25**: `ui/WebViewActivity.kt` — JS enabled, file access, universal access, JS bridge, user-controlled URL
 - [x] **MOB-26**: `ui/QrScanActivity.kt` — QR code scanner
-- [ ] **MOB-27**: `util/Logger.kt` — `Log.d` with card numbers and CVVs
-- [ ] **MOB-28**: `util/Constants.kt` — hardcoded `API_KEY`, `HMAC_SECRET`, `STRIPE_PUBLISHABLE`
+- [x] **MOB-27**: `util/Logger.kt` — `Log.d` with card numbers and CVVs
+- [x] **MOB-28**: `util/Constants.kt` — hardcoded `API_KEY`, `HMAC_SECRET`, `STRIPE_PUBLISHABLE`
 - [x] **MOB-29**: `VaultPayApp.kt`, `MainActivity.kt` — app entry points
 
 ### C++ Library (`libs/vaultcrypto/`)
@@ -280,10 +280,10 @@
 | MOB-04 | Phase 10 | Complete |
 | MOB-05 | Phase 10 | Complete |
 | MOB-06 | Phase 10 | Complete |
-| MOB-07 | Phase 11 | Pending |
-| MOB-08 | Phase 11 | Pending |
-| MOB-09 | Phase 11 | Pending |
-| MOB-10 | Phase 11 | Pending |
+| MOB-07 | Phase 11 | Complete |
+| MOB-08 | Phase 11 | Complete |
+| MOB-09 | Phase 11 | Complete |
+| MOB-10 | Phase 11 | Complete |
 | MOB-11 | Phase 11 | Complete |
 | MOB-12 | Phase 11 | Complete |
 | MOB-13 | Phase 11 | Complete |
@@ -300,8 +300,8 @@
 | MOB-24 | Phase 11 | Complete |
 | MOB-25 | Phase 11 | Complete |
 | MOB-26 | Phase 11 | Complete |
-| MOB-27 | Phase 11 | Pending |
-| MOB-28 | Phase 11 | Pending |
+| MOB-27 | Phase 11 | Complete |
+| MOB-28 | Phase 11 | Complete |
 | MOB-29 | Phase 10 | Complete |
 | CPP-01 | Phase 12 | Pending |
 | CPP-02 | Phase 12 | Pending |
