@@ -58,10 +58,10 @@
 
 ### C# Payments Backend (`backends/payments/`)
 
-- [ ] **CS-01**: Directory structure per spec — `Controllers/`, `Services/`, `Models/`, `Data/`, `Routing/`, `Middleware/`, `Helpers/`
-- [ ] **CS-02**: `Payments.csproj`, `Payments.sln`, `NuGet.Config`, `packages.lock.json`
-- [ ] **CS-03**: `Program.cs` — ASP.NET Core 8 setup, `UseDeveloperExceptionPage()`, env var connection string
-- [ ] **CS-04**: `appsettings.json` — hardcoded DB connection string
+- [x] **CS-01**: Directory structure per spec — `Controllers/`, `Services/`, `Models/`, `Data/`, `Routing/`, `Middleware/`, `Helpers/`
+- [x] **CS-02**: `Payments.csproj`, `Payments.sln`, `NuGet.Config`, `packages.lock.json`
+- [x] **CS-03**: `Program.cs` — ASP.NET Core 8 setup, `UseDeveloperExceptionPage()`, env var connection string
+- [x] **CS-04**: `appsettings.json` — hardcoded DB connection string
 - [ ] **CS-05**: `Controllers/PaymentsController.cs` — mass-assignment, missing rate limit, sensitive errors
 - [ ] **CS-06**: `Controllers/TransactionsController.cs` — BOLA (no ownership check)
 - [ ] **CS-07**: `Controllers/InvoicesController.cs` — command-injection (wkhtmltopdf), path-traversal, arbitrary-upload
@@ -231,10 +231,10 @@
 | GO-27 | Phase 3 | Complete |
 | GO-28 | Phase 3 | Complete |
 | GO-29 | Phase 3 | Complete |
-| CS-01 | Phase 6 | Pending |
-| CS-02 | Phase 6 | Pending |
-| CS-03 | Phase 6 | Pending |
-| CS-04 | Phase 6 | Pending |
+| CS-01 | Phase 6 | Complete |
+| CS-02 | Phase 6 | Complete |
+| CS-03 | Phase 6 | Complete |
+| CS-04 | Phase 6 | Complete |
 | CS-05 | Phase 6 | Pending |
 | CS-06 | Phase 6 | Pending |
 | CS-07 | Phase 6 | Pending |

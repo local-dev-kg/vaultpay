@@ -239,7 +239,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 3. Go Gateway Structure | 2/2 | Complete    | 2026-03-22 |
 | 4. Go Gateway Handlers | 4/4 | Complete    | 2026-03-22 |
 | 5. Go Gateway Middleware & Services | 2/2 | Complete   | 2026-03-23 |
-| 6. C# Payments Structure & Controllers | 0/2 | Not started | - |
+| 6. C# Payments Structure & Controllers | 1/2 | In Progress|  |
 | 7. C# Payments Services, Data & Helpers | 0/TBD | Not started | - |
 | 8. Next.js Frontend Structure & Pages | 0/TBD | Not started | - |
 | 9. Next.js Frontend Components & Libraries | 0/TBD | Not started | - |
