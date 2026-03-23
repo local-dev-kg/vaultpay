@@ -217,7 +217,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 12-01: TBD
+- [ ] 12-01-PLAN.md -- Build system, headers, and first 6 source files (crypto, XML, YAML, validator, archiver, HTTP)
+- [ ] 12-02-PLAN.md -- Remaining 5 source files (template, command, path, serializer, eval) and test fixtures
 
 ### Phase 13: CI/CD, Docker & Branch Strategy
 **Goal**: CI pipeline, Docker images, compose file, and all three branches (main, edge/empty-repo, edge/massive-repo) exist
@@ -252,5 +253,5 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> ... -> 13
 | 9. Next.js Frontend Components & Libraries | 2/2 | Complete   | 2026-03-23 |
 | 10. Kotlin Mobile Structure & Config | 2/2 | Complete    | 2026-03-23 |
 | 11. Kotlin Mobile Features | 4/4 | Complete    | 2026-03-23 |
-| 12. C++ Shared Library | 0/TBD | Not started | - |
+| 12. C++ Shared Library | 0/2 | Not started | - |
 | 13. CI/CD, Docker & Branch Strategy | 0/TBD | Not started | - |
