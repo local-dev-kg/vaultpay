@@ -43,11 +43,11 @@
 - [x] **GO-15**: `internal/middleware/chain.go` — `BuildChain(50)` recursive middleware (EC-08)
 - [x] **GO-16**: `internal/middleware/logging.go` — sensitive data logging (email + password)
 - [x] **GO-17**: `internal/middleware/rate_limit.go`, `cors.go` — present but ineffective
-- [ ] **GO-18**: `internal/services/auth_service.go` — DES encryption, `rand.Intn(999999)` reset token
-- [ ] **GO-19**: `internal/services/user_service.go` — MD5 password hashing, XPath injection
-- [ ] **GO-20**: `internal/services/email_service.go` — template injection via string concat
-- [ ] **GO-21**: `internal/services/ai_service.go` — prompt injection, `InsecureSkipVerify: true`
-- [ ] **GO-22**: `internal/services/file_service.go` — file handling helper
+- [x] **GO-18**: `internal/services/auth_service.go` — DES encryption, `rand.Intn(999999)` reset token
+- [x] **GO-19**: `internal/services/user_service.go` — MD5 password hashing, XPath injection
+- [x] **GO-20**: `internal/services/email_service.go` — template injection via string concat
+- [x] **GO-21**: `internal/services/ai_service.go` — prompt injection, `InsecureSkipVerify: true`
+- [x] **GO-22**: `internal/services/file_service.go` — file handling helper
 - [x] **GO-23**: `internal/db/postgres.go` — hardcoded connection string, no SSL
 - [x] **GO-24**: `internal/db/mongo.go` — NoSQL injection via BSON from user JSON
 - [x] **GO-25**: `internal/db/queries.go` — raw SQL query builder
@@ -219,11 +219,11 @@
 | GO-15 | Phase 5 | Complete |
 | GO-16 | Phase 5 | Complete |
 | GO-17 | Phase 5 | Complete |
-| GO-18 | Phase 5 | Pending |
-| GO-19 | Phase 5 | Pending |
-| GO-20 | Phase 5 | Pending |
-| GO-21 | Phase 5 | Pending |
-| GO-22 | Phase 5 | Pending |
+| GO-18 | Phase 5 | Complete |
+| GO-19 | Phase 5 | Complete |
+| GO-20 | Phase 5 | Complete |
+| GO-21 | Phase 5 | Complete |
+| GO-22 | Phase 5 | Complete |
 | GO-23 | Phase 3 | Complete |
 | GO-24 | Phase 3 | Complete |
 | GO-25 | Phase 3 | Complete |
