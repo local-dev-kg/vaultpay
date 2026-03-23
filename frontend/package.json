@@ -1,0 +1,26 @@
+{
+  "name": "vaultpay-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.20",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@vaultpay/ui-kit": "^1.0.0",
+    "socket.io-client": "^4.7.5",
+    "@next/env": "14.0.0-rc.1",
+    "@company/analytics-sdk": "2.0.0-beta.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/node": "^20.14.0"
+  }
+}
