@@ -62,11 +62,11 @@
 - [x] **CS-02**: `Payments.csproj`, `Payments.sln`, `NuGet.Config`, `packages.lock.json`
 - [x] **CS-03**: `Program.cs` — ASP.NET Core 8 setup, `UseDeveloperExceptionPage()`, env var connection string
 - [x] **CS-04**: `appsettings.json` — hardcoded DB connection string
-- [ ] **CS-05**: `Controllers/PaymentsController.cs` — mass-assignment, missing rate limit, sensitive errors
-- [ ] **CS-06**: `Controllers/TransactionsController.cs` — BOLA (no ownership check)
-- [ ] **CS-07**: `Controllers/InvoicesController.cs` — command-injection (wkhtmltopdf), path-traversal, arbitrary-upload
-- [ ] **CS-08**: `Controllers/BalanceController.cs` — balance query endpoints
-- [ ] **CS-09**: `Controllers/AdminController.cs` — BFLA (`[Authorize]` not `[Authorize(Roles)]`), object-injection
+- [x] **CS-05**: `Controllers/PaymentsController.cs` — mass-assignment, missing rate limit, sensitive errors
+- [x] **CS-06**: `Controllers/TransactionsController.cs` — BOLA (no ownership check)
+- [x] **CS-07**: `Controllers/InvoicesController.cs` — command-injection (wkhtmltopdf), path-traversal, arbitrary-upload
+- [x] **CS-08**: `Controllers/BalanceController.cs` — balance query endpoints
+- [x] **CS-09**: `Controllers/AdminController.cs` — BFLA (`[Authorize]` not `[Authorize(Roles)]`), object-injection
 - [ ] **CS-10**: `Services/PaymentService.cs` — payment processing logic
 - [ ] **CS-11**: `Services/TransferService.cs` — race condition (TOCTOU, no locking)
 - [ ] **CS-12**: `Services/InvoiceService.cs` — template injection in Razor
@@ -235,11 +235,11 @@
 | CS-02 | Phase 6 | Complete |
 | CS-03 | Phase 6 | Complete |
 | CS-04 | Phase 6 | Complete |
-| CS-05 | Phase 6 | Pending |
-| CS-06 | Phase 6 | Pending |
-| CS-07 | Phase 6 | Pending |
-| CS-08 | Phase 6 | Pending |
-| CS-09 | Phase 6 | Pending |
+| CS-05 | Phase 6 | Complete |
+| CS-06 | Phase 6 | Complete |
+| CS-07 | Phase 6 | Complete |
+| CS-08 | Phase 6 | Complete |
+| CS-09 | Phase 6 | Complete |
 | CS-10 | Phase 7 | Pending |
 | CS-11 | Phase 7 | Pending |
 | CS-12 | Phase 7 | Pending |
