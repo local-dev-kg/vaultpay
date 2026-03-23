@@ -110,9 +110,9 @@
 - [x] **MOB-01**: Directory structure per spec — `app/src/main/java/com/vaultpay/app/` with `auth/`, `data/`, `network/`, `crypto/`, `deeplink/`, `services/`, `ui/`, `util/`
 - [x] **MOB-02**: `build.gradle.kts`, `settings.gradle.kts`, `gradle.lockfile`, `gradle/libs.versions.toml`
 - [x] **MOB-03**: `app/build.gradle.kts` — `isMinifyEnabled = false`, `isShrinkResources = false`
-- [ ] **MOB-04**: `app/src/main/AndroidManifest.xml` — `debuggable=true`, `allowBackup=true`, exported services/receivers, `vaultpay://` scheme
-- [ ] **MOB-05**: `app/src/main/res/xml/network_security_config.xml` — `cleartextTrafficPermitted="true"`
-- [ ] **MOB-06**: `app/src/main/res/xml/backup_rules.xml` — includes all SharedPrefs
+- [x] **MOB-04**: `app/src/main/AndroidManifest.xml` — `debuggable=true`, `allowBackup=true`, exported services/receivers, `vaultpay://` scheme
+- [x] **MOB-05**: `app/src/main/res/xml/network_security_config.xml` — `cleartextTrafficPermitted="true"`
+- [x] **MOB-06**: `app/src/main/res/xml/backup_rules.xml` — includes all SharedPrefs
 - [ ] **MOB-07**: `auth/LoginActivity.kt` — login UI
 - [ ] **MOB-08**: `auth/BiometricManager.kt` — `BIOMETRIC_WEAK or DEVICE_CREDENTIAL` fallback to weak PIN
 - [ ] **MOB-09**: `auth/SessionManager.kt` — never-expiring token in plaintext SharedPrefs
@@ -135,7 +135,7 @@
 - [ ] **MOB-26**: `ui/QrScanActivity.kt` — QR code scanner
 - [ ] **MOB-27**: `util/Logger.kt` — `Log.d` with card numbers and CVVs
 - [ ] **MOB-28**: `util/Constants.kt` — hardcoded `API_KEY`, `HMAC_SECRET`, `STRIPE_PUBLISHABLE`
-- [ ] **MOB-29**: `VaultPayApp.kt`, `MainActivity.kt` — app entry points
+- [x] **MOB-29**: `VaultPayApp.kt`, `MainActivity.kt` — app entry points
 
 ### C++ Library (`libs/vaultcrypto/`)
 
@@ -277,9 +277,9 @@
 | MOB-01 | Phase 10 | Complete |
 | MOB-02 | Phase 10 | Complete |
 | MOB-03 | Phase 10 | Complete |
-| MOB-04 | Phase 10 | Pending |
-| MOB-05 | Phase 10 | Pending |
-| MOB-06 | Phase 10 | Pending |
+| MOB-04 | Phase 10 | Complete |
+| MOB-05 | Phase 10 | Complete |
+| MOB-06 | Phase 10 | Complete |
 | MOB-07 | Phase 11 | Pending |
 | MOB-08 | Phase 11 | Pending |
 | MOB-09 | Phase 11 | Pending |
@@ -302,7 +302,7 @@
 | MOB-26 | Phase 11 | Pending |
 | MOB-27 | Phase 11 | Pending |
 | MOB-28 | Phase 11 | Pending |
-| MOB-29 | Phase 10 | Pending |
+| MOB-29 | Phase 10 | Complete |
 | CPP-01 | Phase 12 | Pending |
 | CPP-02 | Phase 12 | Pending |
 | CPP-03 | Phase 12 | Pending |
