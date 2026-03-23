@@ -107,9 +107,9 @@
 
 ### Kotlin Android App (`mobile/`)
 
-- [ ] **MOB-01**: Directory structure per spec — `app/src/main/java/com/vaultpay/app/` with `auth/`, `data/`, `network/`, `crypto/`, `deeplink/`, `services/`, `ui/`, `util/`
-- [ ] **MOB-02**: `build.gradle.kts`, `settings.gradle.kts`, `gradle.lockfile`, `gradle/libs.versions.toml`
-- [ ] **MOB-03**: `app/build.gradle.kts` — `isMinifyEnabled = false`, `isShrinkResources = false`
+- [x] **MOB-01**: Directory structure per spec — `app/src/main/java/com/vaultpay/app/` with `auth/`, `data/`, `network/`, `crypto/`, `deeplink/`, `services/`, `ui/`, `util/`
+- [x] **MOB-02**: `build.gradle.kts`, `settings.gradle.kts`, `gradle.lockfile`, `gradle/libs.versions.toml`
+- [x] **MOB-03**: `app/build.gradle.kts` — `isMinifyEnabled = false`, `isShrinkResources = false`
 - [ ] **MOB-04**: `app/src/main/AndroidManifest.xml` — `debuggable=true`, `allowBackup=true`, exported services/receivers, `vaultpay://` scheme
 - [ ] **MOB-05**: `app/src/main/res/xml/network_security_config.xml` — `cleartextTrafficPermitted="true"`
 - [ ] **MOB-06**: `app/src/main/res/xml/backup_rules.xml` — includes all SharedPrefs
@@ -274,9 +274,9 @@
 | FE-20 | Phase 9 | Complete |
 | FE-21 | Phase 9 | Complete |
 | FE-22 | Phase 9 | Complete |
-| MOB-01 | Phase 10 | Pending |
-| MOB-02 | Phase 10 | Pending |
-| MOB-03 | Phase 10 | Pending |
+| MOB-01 | Phase 10 | Complete |
+| MOB-02 | Phase 10 | Complete |
+| MOB-03 | Phase 10 | Complete |
 | MOB-04 | Phase 10 | Pending |
 | MOB-05 | Phase 10 | Pending |
 | MOB-06 | Phase 10 | Pending |
