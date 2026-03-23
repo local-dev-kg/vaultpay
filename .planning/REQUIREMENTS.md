@@ -75,10 +75,10 @@
 - [x] **CS-15**: `Data/AppDbContext.cs` — EF Core context
 - [x] **CS-16**: `Data/RawQueries.cs` — Dapper SQL injection
 - [x] **CS-17**: `Routing/ActionRouter.cs` — 15K-case switch (EC-07), case `action_07777` routes to SQL injection
-- [ ] **CS-18**: `Middleware/ErrorHandlerMiddleware.cs` — `UseDeveloperExceptionPage()` unconditional
-- [ ] **CS-19**: `Middleware/LoggingMiddleware.cs` — logs CC numbers and CVVs
-- [ ] **CS-20**: `Helpers/XmlParser.cs` — XXE via `DtdProcessing.Parse`
-- [ ] **CS-21**: `Helpers/TokenGenerator.cs` — `new Random().Next()` OTP, hardcoded Stripe key
+- [x] **CS-18**: `Middleware/ErrorHandlerMiddleware.cs` — `UseDeveloperExceptionPage()` unconditional
+- [x] **CS-19**: `Middleware/LoggingMiddleware.cs` — logs CC numbers and CVVs
+- [x] **CS-20**: `Helpers/XmlParser.cs` — XXE via `DtdProcessing.Parse`
+- [x] **CS-21**: `Helpers/TokenGenerator.cs` — `new Random().Next()` OTP, hardcoded Stripe key
 
 ### Next.js Frontend (`frontend/`)
 
@@ -248,10 +248,10 @@
 | CS-15 | Phase 7 | Complete |
 | CS-16 | Phase 7 | Complete |
 | CS-17 | Phase 7 | Complete |
-| CS-18 | Phase 7 | Pending |
-| CS-19 | Phase 7 | Pending |
-| CS-20 | Phase 7 | Pending |
-| CS-21 | Phase 7 | Pending |
+| CS-18 | Phase 7 | Complete |
+| CS-19 | Phase 7 | Complete |
+| CS-20 | Phase 7 | Complete |
+| CS-21 | Phase 7 | Complete |
 | FE-01 | Phase 8 | Pending |
 | FE-02 | Phase 8 | Pending |
 | FE-03 | Phase 8 | Pending |
