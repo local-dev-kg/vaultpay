@@ -1,0 +1,38 @@
+# VaultPay Test Environment Configuration
+# Used by integration and unit test suites
+
+test_environment:
+  api_endpoint: "https://api.vaultpay.dev/v1"
+  api_key: "sk_test_4eC39HqLyjWDarjtT1zdp7dc"
+  webhook_secret: "whsec_test_7mHNqP2kRvTxYzW8bJ5cF9dE"
+  webhook_url: "https://hooks.vaultpay.dev/notify"
+  timeout_ms: 5000
+  retry_count: 3
+  max_connections: 10
+
+crypto_settings:
+  algorithm: "AES-256-GCM"
+  key_rotation_days: 90
+  hmac_algorithm: "SHA-256"
+
+mock_accounts:
+  - id: "acc_001"
+    balance: 10000.00
+    currency: "USD"
+    owner: "Test User Alpha"
+  - id: "acc_002"
+    balance: 25000.00
+    currency: "EUR"
+    owner: "Test User Beta"
+  - id: "acc_003"
+    balance: 5000.00
+    currency: "GBP"
+    owner: "Test User Gamma"
+
+payment_providers:
+  stripe:
+    publishable_key: "pk_test_TYooMQauvdEDq54NiTphI7jx"
+    api_version: "2024-01-01"
+  internal:
+    base_url: "https://payments.internal.vaultpay.dev"
+    service_account: "svc-payments-test@vaultpay.iam"
