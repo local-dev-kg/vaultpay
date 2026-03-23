@@ -157,14 +157,14 @@
 
 ### CI/CD & Docker
 
-- [ ] **CI-01**: `.github/workflows/ci.yml` — GitHub Actions CI pipeline
-- [ ] **CI-02**: `Dockerfile.gateway` — Go gateway Docker image
-- [ ] **CI-03**: `Dockerfile.payments` — C# payments Docker image
-- [ ] **CI-04**: `docker-compose.yml` — multi-service compose (gateway, payments, frontend, postgres, mongo, redis)
+- [x] **CI-01**: `.github/workflows/ci.yml` — GitHub Actions CI pipeline
+- [x] **CI-02**: `Dockerfile.gateway` — Go gateway Docker image
+- [x] **CI-03**: `Dockerfile.payments` — C# payments Docker image
+- [x] **CI-04**: `docker-compose.yml` — multi-service compose (gateway, payments, frontend, postgres, mongo, redis)
 
 ### Branch Strategy
 
-- [ ] **BRANCH-01**: `main` branch — full app with all vulns and EC-01,02,03,06,07,08,09,11,12,13,14,15
+- [x] **BRANCH-01**: `main` branch — full app with all vulns and EC-01,02,03,06,07,08,09,11,12,13,14,15
 - [ ] **BRANCH-02**: `edge/empty-repo` branch — config files only, zero source (EC-04)
 - [ ] **BRANCH-03**: `edge/massive-repo` branch — main + 600K LOC generated Go + 5000+ npm deps (EC-05, EC-10)
 
@@ -318,11 +318,11 @@
 | CPP-13 | Phase 12 | Complete |
 | CPP-14 | Phase 12 | Complete |
 | CPP-15 | Phase 12 | Complete |
-| CI-01 | Phase 13 | Pending |
-| CI-02 | Phase 13 | Pending |
-| CI-03 | Phase 13 | Pending |
-| CI-04 | Phase 13 | Pending |
-| BRANCH-01 | Phase 13 | Pending |
+| CI-01 | Phase 13 | Complete |
+| CI-02 | Phase 13 | Complete |
+| CI-03 | Phase 13 | Complete |
+| CI-04 | Phase 13 | Complete |
+| BRANCH-01 | Phase 13 | Complete |
 | BRANCH-02 | Phase 13 | Pending |
 | BRANCH-03 | Phase 13 | Pending |
 

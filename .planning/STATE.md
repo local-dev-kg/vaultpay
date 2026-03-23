@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: completed
-stopped_at: Completed 12-02-PLAN.md
-last_updated: "2026-03-23T02:52:21.675Z"
-last_activity: 2026-03-23 -- Completed 12-01-PLAN.md (C++ shared library scaffold with build system, headers, and 6 source files)
+stopped_at: Completed 13-01-PLAN.md
+last_updated: "2026-03-23T03:10:28.494Z"
+last_activity: 2026-03-23 -- Completed 13-01-PLAN.md (CI workflow and Dockerfiles with SAST IaC findings)
 progress:
   total_phases: 13
   completed_phases: 12
-  total_plans: 28
-  completed_plans: 28
-  percent: 96
+  total_plans: 30
+  completed_plans: 29
+  percent: 97
 ---
 
 # Project State
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-23)
 
 **Core value:** A realistic-looking fintech monorepo that exercises every SAST vulnerability category across 5 languages with zero in-code indication of intentional weakness.
-**Current focus:** Phase 12 Plan 01 complete (C++ library scaffold), ready for Phase 12 Plan 02
+**Current focus:** Phase 13 Plan 01 complete (CI workflow and Dockerfiles), ready for Phase 13 Plan 02
 
 ## Current Position
 
-Phase: 12 of 13 (C++ Shared Library)
+Phase: 13 of 13 (CI/CD, Docker, Branch Strategy)
 Plan: 1 of 2 in current phase
-Status: Phase 12 plan 01 complete, ready for plan 02
-Last activity: 2026-03-23 -- Completed 12-01-PLAN.md (C++ shared library scaffold with build system, headers, and 6 source files)
+Status: Phase 13 plan 01 complete, ready for plan 02
+Last activity: 2026-03-23 -- Completed 13-01-PLAN.md (CI workflow and Dockerfiles with SAST IaC findings)
 
-Progress: [██████████] 96%
+Progress: [██████████] 97%
 
 ## Performance Metrics
 
@@ -75,6 +75,7 @@ Progress: [██████████] 96%
 | Phase 11 P01 | 4 | 2 tasks | 6 files |
 | Phase 12 P01 | 3 | 2 tasks | 15 files |
 | Phase 12 P02 | 4 | 2 tasks | 7 files |
+| Phase 13 P01 | 1 | 2 tasks | 3 files |
 
 ## Accumulated Context
 
@@ -127,6 +128,8 @@ Recent decisions affecting current work:
 - [Phase 11]: RootDetector uses object singleton since it has no Context dependency
 - [Phase 12]: Wrote .h files with inline license headers since add-headers.sh only targets .cpp extension
 - [Phase 12]: Plan 01 files created as prerequisite since plan 01 had not been executed yet (Rule 3 blocking)
+- [Phase 13]: Used golang:1.23-alpine as builder base (closest standard tag to project Go 1.26.1)
+- [Phase 13]: Intentional SAST IaC findings: root user, no HEALTHCHECK, .env in gateway image, Development mode in payments
 
 ### Pending Todos
 
@@ -138,6 +141,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-23T02:52:21.673Z
-Stopped at: Completed 12-02-PLAN.md
+Last session: 2026-03-23T03:10:28.491Z
+Stopped at: Completed 13-01-PLAN.md
 Resume file: None
