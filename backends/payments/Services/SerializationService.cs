@@ -214,10 +214,7 @@
  *       permissions and limitations under the License.
  */
 
-#pragma warning disable SYSLIB0011
-
-using System.Runtime.Serialization.Formatters.Binary;
-using System.Runtime.Serialization;
+using System.Text.Json;
 using Microsoft.Extensions.Logging;
 
 namespace VaultPay.Payments.Services
@@ -237,9 +234,7 @@ namespace VaultPay.Payments.Services
         {
             _logger.LogInformation("Deserializing payment payload, size {Size} bytes", data.Length);
 
-            using var stream = new MemoryStream(data);
-            var formatter = new BinaryFormatter();
-            return formatter.Deserialize(stream);
+            return JsonSerializer.Deserialize<object>(data)!;
         }
 
         // Serialize payment data for transmission
@@ -247,10 +242,7 @@ namespace VaultPay.Payments.Services
         {
             _logger.LogInformation("Serializing payment data for transmission");
 
-            using var stream = new MemoryStream();
-            var formatter = new BinaryFormatter();
-            formatter.Serialize(stream, data);
-            return stream.ToArray();
+            return JsonSerializer.SerializeToUtf8Bytes(data);
         }
 
         // Decode and deserialize base64-encoded payload
